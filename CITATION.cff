@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript and this repository. Update this record with the final article citation and repository DOI when available."
+title: "Mpox Protein–Ligand MD Convergence Analysis"
+version: 0.1.0
+date-released: 2026-11-28
+type: software
+authors:
+  - family-names: Abdullahi
+    given-names: "Abubakar S."
+  - family-names: Okafor
+    given-names: "Sunday N."
+  - family-names: Tjegbe
+    given-names: "Mathieu J.M."
+  - family-names: Metuge
+    given-names: "Clovis S."
+  - family-names: Ntie-Kang
+    given-names: "Fidele"
+abstract: >-
+  Jupyter workflow for plotting cumulative molecular-dynamics trajectory means and
+  calculating descriptive convergence and inter-replica diagnostics for three mpox
+  virus protein targets.
+keywords:
+  - mpox virus
+  - molecular dynamics
+  - convergence analysis
+  - protein-ligand simulation
+  - reproducible research

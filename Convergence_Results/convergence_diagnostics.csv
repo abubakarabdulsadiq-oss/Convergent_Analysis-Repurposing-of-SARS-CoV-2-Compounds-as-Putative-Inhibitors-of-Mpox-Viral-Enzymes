@@ -1,0 +1,28 @@
+﻿Target,Ligand,Metric,d cum mean 50-100%,Drift/10ns,KS D,Spread,Verdict
+80RV,MD1203,Ligand RMSD (self-aligned),+0.173 / -0.019,+0.08 / -0.01,0.49 / 0.10,0.51,Converged
+80RV,MD1203,Ligand RMSD (protein-aligned),+0.746 / +0.059,+0.30 / -0.01,0.88 / 0.21,0.55,Converged
+80RV,MD1203,Protein Ca RMSD,+0.158 / +0.043,+0.06 / +0.01,0.59 / 0.25,0.07,Converged
+8B07,Sinefungin,Ligand RMSD (self-aligned),-0.155 / -0.009,-0.06 / -0.01,0.72 / 0.08,0.16,Converged
+8B07,Sinefungin,Ligand RMSD (protein-aligned),+0.291 / +0.303,+0.12 / +0.18,0.72 / 0.47,2.10,Converged
+8B07,Sinefungin,Protein Ca RMSD,+0.079 / +0.153,+0.04 / +0.07,0.49 / 0.59,0.14,Converged
+80RV,FAD,Ligand RMSD (self-aligned),+0.056 / -0.218,+0.02 / -0.12,0.40 / 0.45,1.07,Converged
+80RV,FAD,Ligand RMSD (protein-aligned),-1.311 / +0.501,-0.18 / +0.20,0.57 / 0.31,2.87,Converging (Rep 1)
+80RV,FAD,Protein Ca RMSD,-0.070 / +0.011,-0.02 / +0.01,0.30 / 0.17,0.00,Converged
+8B07,J01-05,Ligand RMSD (self-aligned),+0.421 / -0.065,+0.17 / -0.03,0.86 / 0.25,0.73,Converged
+8B07,J01-05,Ligand RMSD (protein-aligned),+0.590 / -0.137,+0.26 / -0.07,0.76 / 0.27,3.05,Converged
+8B07,J01-05,Protein Ca RMSD,-0.002 / -0.113,+0.01 / -0.04,0.06 / 0.54,0.37,Converged
+9LIL,J02-11,Ligand RMSD (self-aligned),-0.092 / +0.135,-0.03 / +0.07,0.43 / 0.56,0.34,Converged
+9LIL,J02-11,Ligand RMSD (protein-aligned),-0.497 / -0.668,-0.27 / -0.29,0.51 / 0.42,3.78,Converged
+9LIL,J02-11,Protein Ca RMSD,-0.027 / +0.409,+0.00 / +0.21,0.17 / 0.51,0.19,Converged
+80RV,J02_14,Ligand RMSD (self-aligned),-0.318 / -0.119,-0.14 / -0.03,0.59 / 0.25,0.56,Converged
+80RV,J02_14,Ligand RMSD (protein-aligned),-0.265 / +0.004,-0.05 / -0.01,0.32 / 0.07,1.87,Converged
+80RV,J02_14,Protein Ca RMSD,+0.018 / -0.037,+0.01 / -0.01,0.09 / 0.20,0.05,Converged
+8B07,J08-51,Ligand RMSD (self-aligned),+0.003 / +0.073,+0.01 / +0.03,0.08 / 0.34,0.12,Converged
+8B07,J08-51,Ligand RMSD (protein-aligned),-0.357 / -0.131,-0.24 / -0.05,0.31 / 0.20,0.35,Converged
+8B07,J08-51,Protein Ca RMSD,+0.056 / +0.102,+0.04 / +0.06,0.27 / 0.53,0.21,Converged
+9LIL,J08-67,Ligand RMSD (self-aligned),+0.004 / +0.191,+0.02 / +0.11,0.19 / 0.34,0.11,Converged
+9LIL,J08-67,Ligand RMSD (protein-aligned),+0.544 / +2.213,+0.34 / +1.34,0.28 / 0.39,6.89,Converging (Rep 2)
+9LIL,J08-67,Protein Ca RMSD,+0.033 / +0.098,+0.02 / +0.04,0.12 / 0.37,0.68,Converged
+9LIL,TTP-6171,Ligand RMSD (self-aligned),-0.911 / +0.241,-0.36 / +0.15,0.87 / 0.34,0.18,Converging (Rep 1)
+9LIL,TTP-6171,Ligand RMSD (protein-aligned),+0.039 / +0.144,+0.04 / +0.13,0.17 / 0.14,2.47,Converged
+9LIL,TTP-6171,Protein Ca RMSD,+0.432 / +0.430,+0.20 / +0.20,0.66 / 0.71,0.10,Converged

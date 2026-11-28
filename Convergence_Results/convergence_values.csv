@@ -1,0 +1,1441 @@
+﻿Target,Ligand,Parameter,Replica,Trajectory_included_ns,Cumulative_mean
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 1,28.0,1.7658
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 1,36.0,1.9261
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 1,44.0,1.8863
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 1,52.0,1.9151
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 1,60.0,1.9562
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 1,68.0,2.0062
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 1,76.0,2.0448
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 1,84.0,2.0806
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 1,92.0,2.1068
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 1,100.0,2.1285
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 2,28.0,1.7872
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 2,36.0,1.7531
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 2,44.0,1.7097
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 2,52.0,1.6537
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 2,60.0,1.6406
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 2,68.0,1.6154
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 2,76.0,1.6214
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 2,84.0,1.6266
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 2,92.0,1.6129
+80RV,MD1203,Ligand Self-aligned RMSD,Replica 2,100.0,1.621
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 1,28.0,3.5527
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 1,36.0,3.721
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 1,44.0,3.634
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 1,52.0,3.5962
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 1,60.0,3.7584
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 1,68.0,4.0209
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 1,76.0,4.1751
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 1,84.0,4.3008
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 1,92.0,4.4131
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 1,100.0,4.5043
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 2,28.0,4.8405
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 2,36.0,4.8738
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 2,44.0,4.9538
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 2,52.0,5.0194
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 2,60.0,4.9956
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 2,68.0,5.1193
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 2,76.0,5.1134
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 2,84.0,5.138
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 2,92.0,5.1235
+80RV,MD1203,Ligand Protein-aligned RMSD,Replica 2,100.0,5.0545
+80RV,MD1203,Ligand MolSA,Replica 1,28.0,444.973
+80RV,MD1203,Ligand MolSA,Replica 1,36.0,447.0989
+80RV,MD1203,Ligand MolSA,Replica 1,44.0,448.4965
+80RV,MD1203,Ligand MolSA,Replica 1,52.0,449.0942
+80RV,MD1203,Ligand MolSA,Replica 1,60.0,449.4827
+80RV,MD1203,Ligand MolSA,Replica 1,68.0,450.4981
+80RV,MD1203,Ligand MolSA,Replica 1,76.0,450.9701
+80RV,MD1203,Ligand MolSA,Replica 1,84.0,451.514
+80RV,MD1203,Ligand MolSA,Replica 1,92.0,452.0022
+80RV,MD1203,Ligand MolSA,Replica 1,100.0,452.4083
+80RV,MD1203,Ligand MolSA,Replica 2,28.0,454.0509
+80RV,MD1203,Ligand MolSA,Replica 2,36.0,454.484
+80RV,MD1203,Ligand MolSA,Replica 2,44.0,454.7823
+80RV,MD1203,Ligand MolSA,Replica 2,52.0,453.8371
+80RV,MD1203,Ligand MolSA,Replica 2,60.0,453.805
+80RV,MD1203,Ligand MolSA,Replica 2,68.0,453.1945
+80RV,MD1203,Ligand MolSA,Replica 2,76.0,453.3654
+80RV,MD1203,Ligand MolSA,Replica 2,84.0,453.5947
+80RV,MD1203,Ligand MolSA,Replica 2,92.0,453.4334
+80RV,MD1203,Ligand MolSA,Replica 2,100.0,453.5142
+80RV,MD1203,Ligand PSA,Replica 1,28.0,373.4251
+80RV,MD1203,Ligand PSA,Replica 1,36.0,378.2731
+80RV,MD1203,Ligand PSA,Replica 1,44.0,380.7302
+80RV,MD1203,Ligand PSA,Replica 1,52.0,381.4691
+80RV,MD1203,Ligand PSA,Replica 1,60.0,382.2666
+80RV,MD1203,Ligand PSA,Replica 1,68.0,384.7131
+80RV,MD1203,Ligand PSA,Replica 1,76.0,385.9238
+80RV,MD1203,Ligand PSA,Replica 1,84.0,387.052
+80RV,MD1203,Ligand PSA,Replica 1,92.0,387.9717
+80RV,MD1203,Ligand PSA,Replica 1,100.0,388.8117
+80RV,MD1203,Ligand PSA,Replica 2,28.0,393.4969
+80RV,MD1203,Ligand PSA,Replica 2,36.0,393.3886
+80RV,MD1203,Ligand PSA,Replica 2,44.0,393.4759
+80RV,MD1203,Ligand PSA,Replica 2,52.0,391.4732
+80RV,MD1203,Ligand PSA,Replica 2,60.0,392.0097
+80RV,MD1203,Ligand PSA,Replica 2,68.0,390.513
+80RV,MD1203,Ligand PSA,Replica 2,76.0,391.0008
+80RV,MD1203,Ligand PSA,Replica 2,84.0,391.4843
+80RV,MD1203,Ligand PSA,Replica 2,92.0,391.0565
+80RV,MD1203,Ligand PSA,Replica 2,100.0,391.2425
+80RV,MD1203,Protein Cα RMSD,Replica 1,28.0,1.6554
+80RV,MD1203,Protein Cα RMSD,Replica 1,36.0,1.6058
+80RV,MD1203,Protein Cα RMSD,Replica 1,44.0,1.6047
+80RV,MD1203,Protein Cα RMSD,Replica 1,52.0,1.5903
+80RV,MD1203,Protein Cα RMSD,Replica 1,60.0,1.7025
+80RV,MD1203,Protein Cα RMSD,Replica 1,68.0,1.7677
+80RV,MD1203,Protein Cα RMSD,Replica 1,76.0,1.8168
+80RV,MD1203,Protein Cα RMSD,Replica 1,84.0,1.861
+80RV,MD1203,Protein Cα RMSD,Replica 1,92.0,1.8666
+80RV,MD1203,Protein Cα RMSD,Replica 1,100.0,1.8597
+80RV,MD1203,Protein Cα RMSD,Replica 2,28.0,1.8583
+80RV,MD1203,Protein Cα RMSD,Replica 2,36.0,1.8439
+80RV,MD1203,Protein Cα RMSD,Replica 2,44.0,1.8708
+80RV,MD1203,Protein Cα RMSD,Replica 2,52.0,1.8639
+80RV,MD1203,Protein Cα RMSD,Replica 2,60.0,1.8864
+80RV,MD1203,Protein Cα RMSD,Replica 2,68.0,1.8997
+80RV,MD1203,Protein Cα RMSD,Replica 2,76.0,1.92
+80RV,MD1203,Protein Cα RMSD,Replica 2,84.0,1.9459
+80RV,MD1203,Protein Cα RMSD,Replica 2,92.0,1.9507
+80RV,MD1203,Protein Cα RMSD,Replica 2,100.0,1.9288
+80RV,MD1203,Ligand SASA,Replica 1,28.0,401.7025
+80RV,MD1203,Ligand SASA,Replica 1,36.0,404.7138
+80RV,MD1203,Ligand SASA,Replica 1,44.0,412.3244
+80RV,MD1203,Ligand SASA,Replica 1,52.0,410.7578
+80RV,MD1203,Ligand SASA,Replica 1,60.0,401.9862
+80RV,MD1203,Ligand SASA,Replica 1,68.0,389.2002
+80RV,MD1203,Ligand SASA,Replica 1,76.0,383.2011
+80RV,MD1203,Ligand SASA,Replica 1,84.0,376.2536
+80RV,MD1203,Ligand SASA,Replica 1,92.0,370.7624
+80RV,MD1203,Ligand SASA,Replica 1,100.0,366.822
+80RV,MD1203,Ligand SASA,Replica 2,28.0,337.8219
+80RV,MD1203,Ligand SASA,Replica 2,36.0,338.105
+80RV,MD1203,Ligand SASA,Replica 2,44.0,336.2382
+80RV,MD1203,Ligand SASA,Replica 2,52.0,335.7154
+80RV,MD1203,Ligand SASA,Replica 2,60.0,334.3669
+80RV,MD1203,Ligand SASA,Replica 2,68.0,338.2147
+80RV,MD1203,Ligand SASA,Replica 2,76.0,337.8682
+80RV,MD1203,Ligand SASA,Replica 2,84.0,337.7564
+80RV,MD1203,Ligand SASA,Replica 2,92.0,340.2556
+80RV,MD1203,Ligand SASA,Replica 2,100.0,340.2519
+80RV,MD1203,Intramolecular H-bonds,Replica 1,28.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 1,36.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 1,44.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 1,52.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 1,60.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 1,68.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 1,76.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 1,84.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 1,92.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 1,100.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 2,28.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 2,36.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 2,44.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 2,52.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 2,60.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 2,68.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 2,76.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 2,84.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 2,92.0,0.0
+80RV,MD1203,Intramolecular H-bonds,Replica 2,100.0,0.0
+80RV,MD1203,Ligand rGyr,Replica 1,28.0,4.7738
+80RV,MD1203,Ligand rGyr,Replica 1,36.0,4.8482
+80RV,MD1203,Ligand rGyr,Replica 1,44.0,4.8703
+80RV,MD1203,Ligand rGyr,Replica 1,52.0,4.8979
+80RV,MD1203,Ligand rGyr,Replica 1,60.0,4.9165
+80RV,MD1203,Ligand rGyr,Replica 1,68.0,4.9521
+80RV,MD1203,Ligand rGyr,Replica 1,76.0,4.9737
+80RV,MD1203,Ligand rGyr,Replica 1,84.0,4.9957
+80RV,MD1203,Ligand rGyr,Replica 1,92.0,5.0141
+80RV,MD1203,Ligand rGyr,Replica 1,100.0,5.0294
+80RV,MD1203,Ligand rGyr,Replica 2,28.0,5.15
+80RV,MD1203,Ligand rGyr,Replica 2,36.0,5.148
+80RV,MD1203,Ligand rGyr,Replica 2,44.0,5.1401
+80RV,MD1203,Ligand rGyr,Replica 2,52.0,5.0975
+80RV,MD1203,Ligand rGyr,Replica 2,60.0,5.0901
+80RV,MD1203,Ligand rGyr,Replica 2,68.0,5.0659
+80RV,MD1203,Ligand rGyr,Replica 2,76.0,5.0735
+80RV,MD1203,Ligand rGyr,Replica 2,84.0,5.0817
+80RV,MD1203,Ligand rGyr,Replica 2,92.0,5.0707
+80RV,MD1203,Ligand rGyr,Replica 2,100.0,5.0752
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 1,28.0,1.5759
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 1,36.0,1.4233
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 1,44.0,1.4316
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 1,52.0,1.4538
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 1,60.0,1.4669
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 1,68.0,1.4127
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 1,76.0,1.379
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 1,84.0,1.3474
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 1,92.0,1.327
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 1,100.0,1.3123
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 2,28.0,1.1925
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 2,36.0,1.1045
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 2,44.0,1.1015
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 2,52.0,1.1404
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 2,60.0,1.1607
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 2,68.0,1.1718
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 2,76.0,1.179
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 2,84.0,1.1862
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 2,92.0,1.1664
+8B07,Sinefungin,Ligand Self-aligned RMSD,Replica 2,100.0,1.1522
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 1,28.0,1.963
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 1,36.0,1.8619
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 1,44.0,1.8528
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 1,52.0,1.8561
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 1,60.0,1.8529
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 1,68.0,1.9355
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 1,76.0,2.005
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 1,84.0,2.0196
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 1,92.0,2.1008
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 1,100.0,2.1435
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 2,28.0,2.5967
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 2,36.0,3.214
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 2,44.0,3.5234
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 2,52.0,3.7563
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 2,60.0,3.9361
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 2,68.0,4.0468
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 2,76.0,4.1141
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 2,84.0,4.1789
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 2,92.0,4.2133
+8B07,Sinefungin,Ligand Protein-aligned RMSD,Replica 2,100.0,4.2409
+8B07,Sinefungin,Ligand MolSA,Replica 1,28.0,352.6628
+8B07,Sinefungin,Ligand MolSA,Replica 1,36.0,353.6839
+8B07,Sinefungin,Ligand MolSA,Replica 1,44.0,353.1567
+8B07,Sinefungin,Ligand MolSA,Replica 1,52.0,352.7217
+8B07,Sinefungin,Ligand MolSA,Replica 1,60.0,352.2624
+8B07,Sinefungin,Ligand MolSA,Replica 1,68.0,352.81
+8B07,Sinefungin,Ligand MolSA,Replica 1,76.0,352.4693
+8B07,Sinefungin,Ligand MolSA,Replica 1,84.0,352.0752
+8B07,Sinefungin,Ligand MolSA,Replica 1,92.0,352.2895
+8B07,Sinefungin,Ligand MolSA,Replica 1,100.0,352.357
+8B07,Sinefungin,Ligand MolSA,Replica 2,28.0,350.7292
+8B07,Sinefungin,Ligand MolSA,Replica 2,36.0,353.7098
+8B07,Sinefungin,Ligand MolSA,Replica 2,44.0,353.6731
+8B07,Sinefungin,Ligand MolSA,Replica 2,52.0,352.8554
+8B07,Sinefungin,Ligand MolSA,Replica 2,60.0,352.4213
+8B07,Sinefungin,Ligand MolSA,Replica 2,68.0,352.2039
+8B07,Sinefungin,Ligand MolSA,Replica 2,76.0,352.0153
+8B07,Sinefungin,Ligand MolSA,Replica 2,84.0,351.9322
+8B07,Sinefungin,Ligand MolSA,Replica 2,92.0,352.3624
+8B07,Sinefungin,Ligand MolSA,Replica 2,100.0,352.7192
+8B07,Sinefungin,Ligand PSA,Replica 1,28.0,408.7359
+8B07,Sinefungin,Ligand PSA,Replica 1,36.0,408.0108
+8B07,Sinefungin,Ligand PSA,Replica 1,44.0,408.2548
+8B07,Sinefungin,Ligand PSA,Replica 1,52.0,408.2241
+8B07,Sinefungin,Ligand PSA,Replica 1,60.0,408.6818
+8B07,Sinefungin,Ligand PSA,Replica 1,68.0,407.2578
+8B07,Sinefungin,Ligand PSA,Replica 1,76.0,404.2158
+8B07,Sinefungin,Ligand PSA,Replica 1,84.0,401.5303
+8B07,Sinefungin,Ligand PSA,Replica 1,92.0,400.8011
+8B07,Sinefungin,Ligand PSA,Replica 1,100.0,400.3194
+8B07,Sinefungin,Ligand PSA,Replica 2,28.0,382.0833
+8B07,Sinefungin,Ligand PSA,Replica 2,36.0,394.1868
+8B07,Sinefungin,Ligand PSA,Replica 2,44.0,398.436
+8B07,Sinefungin,Ligand PSA,Replica 2,52.0,400.5899
+8B07,Sinefungin,Ligand PSA,Replica 2,60.0,401.743
+8B07,Sinefungin,Ligand PSA,Replica 2,68.0,402.8501
+8B07,Sinefungin,Ligand PSA,Replica 2,76.0,403.5009
+8B07,Sinefungin,Ligand PSA,Replica 2,84.0,403.8633
+8B07,Sinefungin,Ligand PSA,Replica 2,92.0,404.1194
+8B07,Sinefungin,Ligand PSA,Replica 2,100.0,404.152
+8B07,Sinefungin,Protein Cα RMSD,Replica 1,28.0,1.7306
+8B07,Sinefungin,Protein Cα RMSD,Replica 1,36.0,1.7584
+8B07,Sinefungin,Protein Cα RMSD,Replica 1,44.0,1.7542
+8B07,Sinefungin,Protein Cα RMSD,Replica 1,52.0,1.7569
+8B07,Sinefungin,Protein Cα RMSD,Replica 1,60.0,1.7732
+8B07,Sinefungin,Protein Cα RMSD,Replica 1,68.0,1.7951
+8B07,Sinefungin,Protein Cα RMSD,Replica 1,76.0,1.8047
+8B07,Sinefungin,Protein Cα RMSD,Replica 1,84.0,1.8103
+8B07,Sinefungin,Protein Cα RMSD,Replica 1,92.0,1.8319
+8B07,Sinefungin,Protein Cα RMSD,Replica 1,100.0,1.852
+8B07,Sinefungin,Protein Cα RMSD,Replica 2,28.0,1.3983
+8B07,Sinefungin,Protein Cα RMSD,Replica 2,36.0,1.3817
+8B07,Sinefungin,Protein Cα RMSD,Replica 2,44.0,1.4531
+8B07,Sinefungin,Protein Cα RMSD,Replica 2,52.0,1.5111
+8B07,Sinefungin,Protein Cα RMSD,Replica 2,60.0,1.5572
+8B07,Sinefungin,Protein Cα RMSD,Replica 2,68.0,1.599
+8B07,Sinefungin,Protein Cα RMSD,Replica 2,76.0,1.6355
+8B07,Sinefungin,Protein Cα RMSD,Replica 2,84.0,1.6834
+8B07,Sinefungin,Protein Cα RMSD,Replica 2,92.0,1.7057
+8B07,Sinefungin,Protein Cα RMSD,Replica 2,100.0,1.7104
+8B07,Sinefungin,Ligand SASA,Replica 1,28.0,115.3833
+8B07,Sinefungin,Ligand SASA,Replica 1,36.0,108.6505
+8B07,Sinefungin,Ligand SASA,Replica 1,44.0,107.4758
+8B07,Sinefungin,Ligand SASA,Replica 1,52.0,107.3321
+8B07,Sinefungin,Ligand SASA,Replica 1,60.0,102.8555
+8B07,Sinefungin,Ligand SASA,Replica 1,68.0,108.1938
+8B07,Sinefungin,Ligand SASA,Replica 1,76.0,115.3425
+8B07,Sinefungin,Ligand SASA,Replica 1,84.0,121.2331
+8B07,Sinefungin,Ligand SASA,Replica 1,92.0,127.962
+8B07,Sinefungin,Ligand SASA,Replica 1,100.0,133.2647
+8B07,Sinefungin,Ligand SASA,Replica 2,28.0,153.1388
+8B07,Sinefungin,Ligand SASA,Replica 2,36.0,168.6807
+8B07,Sinefungin,Ligand SASA,Replica 2,44.0,171.1943
+8B07,Sinefungin,Ligand SASA,Replica 2,52.0,175.588
+8B07,Sinefungin,Ligand SASA,Replica 2,60.0,177.8712
+8B07,Sinefungin,Ligand SASA,Replica 2,68.0,180.7042
+8B07,Sinefungin,Ligand SASA,Replica 2,76.0,181.5796
+8B07,Sinefungin,Ligand SASA,Replica 2,84.0,182.2929
+8B07,Sinefungin,Ligand SASA,Replica 2,92.0,184.4462
+8B07,Sinefungin,Ligand SASA,Replica 2,100.0,185.9269
+8B07,Sinefungin,Intramolecular H-bonds,Replica 1,28.0,0.0
+8B07,Sinefungin,Intramolecular H-bonds,Replica 1,36.0,0.0
+8B07,Sinefungin,Intramolecular H-bonds,Replica 1,44.0,0.0
+8B07,Sinefungin,Intramolecular H-bonds,Replica 1,52.0,0.0
+8B07,Sinefungin,Intramolecular H-bonds,Replica 1,60.0,0.0
+8B07,Sinefungin,Intramolecular H-bonds,Replica 1,68.0,0.0
+8B07,Sinefungin,Intramolecular H-bonds,Replica 1,76.0,0.0071
+8B07,Sinefungin,Intramolecular H-bonds,Replica 1,84.0,0.0156
+8B07,Sinefungin,Intramolecular H-bonds,Replica 1,92.0,0.0333
+8B07,Sinefungin,Intramolecular H-bonds,Replica 1,100.0,0.0312
+8B07,Sinefungin,Intramolecular H-bonds,Replica 2,28.0,0.037
+8B07,Sinefungin,Intramolecular H-bonds,Replica 2,36.0,0.0186
+8B07,Sinefungin,Intramolecular H-bonds,Replica 2,44.0,0.0124
+8B07,Sinefungin,Intramolecular H-bonds,Replica 2,52.0,0.0125
+8B07,Sinefungin,Intramolecular H-bonds,Replica 2,60.0,0.0125
+8B07,Sinefungin,Intramolecular H-bonds,Replica 2,68.0,0.0104
+8B07,Sinefungin,Intramolecular H-bonds,Replica 2,76.0,0.0089
+8B07,Sinefungin,Intramolecular H-bonds,Replica 2,84.0,0.0078
+8B07,Sinefungin,Intramolecular H-bonds,Replica 2,92.0,0.0069
+8B07,Sinefungin,Intramolecular H-bonds,Replica 2,100.0,0.0062
+8B07,Sinefungin,Ligand rGyr,Replica 1,28.0,4.4551
+8B07,Sinefungin,Ligand rGyr,Replica 1,36.0,4.545
+8B07,Sinefungin,Ligand rGyr,Replica 1,44.0,4.5252
+8B07,Sinefungin,Ligand rGyr,Replica 1,52.0,4.5038
+8B07,Sinefungin,Ligand rGyr,Replica 1,60.0,4.4916
+8B07,Sinefungin,Ligand rGyr,Replica 1,68.0,4.5512
+8B07,Sinefungin,Ligand rGyr,Replica 1,76.0,4.5837
+8B07,Sinefungin,Ligand rGyr,Replica 1,84.0,4.6081
+8B07,Sinefungin,Ligand rGyr,Replica 1,92.0,4.6482
+8B07,Sinefungin,Ligand rGyr,Replica 1,100.0,4.6723
+8B07,Sinefungin,Ligand rGyr,Replica 2,28.0,4.8667
+8B07,Sinefungin,Ligand rGyr,Replica 2,36.0,4.8943
+8B07,Sinefungin,Ligand rGyr,Replica 2,44.0,4.8572
+8B07,Sinefungin,Ligand rGyr,Replica 2,52.0,4.8051
+8B07,Sinefungin,Ligand rGyr,Replica 2,60.0,4.7868
+8B07,Sinefungin,Ligand rGyr,Replica 2,68.0,4.7707
+8B07,Sinefungin,Ligand rGyr,Replica 2,76.0,4.7607
+8B07,Sinefungin,Ligand rGyr,Replica 2,84.0,4.7537
+8B07,Sinefungin,Ligand rGyr,Replica 2,92.0,4.7748
+8B07,Sinefungin,Ligand rGyr,Replica 2,100.0,4.7925
+80RV,FAD,Ligand Self-aligned RMSD,Replica 1,28.0,2.933
+80RV,FAD,Ligand Self-aligned RMSD,Replica 1,36.0,3.1459
+80RV,FAD,Ligand Self-aligned RMSD,Replica 1,44.0,3.1263
+80RV,FAD,Ligand Self-aligned RMSD,Replica 1,52.0,3.1281
+80RV,FAD,Ligand Self-aligned RMSD,Replica 1,60.0,3.137
+80RV,FAD,Ligand Self-aligned RMSD,Replica 1,68.0,3.1615
+80RV,FAD,Ligand Self-aligned RMSD,Replica 1,76.0,3.1741
+80RV,FAD,Ligand Self-aligned RMSD,Replica 1,84.0,3.1842
+80RV,FAD,Ligand Self-aligned RMSD,Replica 1,92.0,3.1888
+80RV,FAD,Ligand Self-aligned RMSD,Replica 1,100.0,3.1931
+80RV,FAD,Ligand Self-aligned RMSD,Replica 2,28.0,4.612
+80RV,FAD,Ligand Self-aligned RMSD,Replica 2,36.0,4.615
+80RV,FAD,Ligand Self-aligned RMSD,Replica 2,44.0,4.5386
+80RV,FAD,Ligand Self-aligned RMSD,Replica 2,52.0,4.4961
+80RV,FAD,Ligand Self-aligned RMSD,Replica 2,60.0,4.4809
+80RV,FAD,Ligand Self-aligned RMSD,Replica 2,68.0,4.4572
+80RV,FAD,Ligand Self-aligned RMSD,Replica 2,76.0,4.4436
+80RV,FAD,Ligand Self-aligned RMSD,Replica 2,84.0,4.4168
+80RV,FAD,Ligand Self-aligned RMSD,Replica 2,92.0,4.3289
+80RV,FAD,Ligand Self-aligned RMSD,Replica 2,100.0,4.2622
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 1,28.0,5.9198
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 1,36.0,6.6156
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 1,44.0,8.3898
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 1,52.0,9.8784
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 1,60.0,10.363
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 1,68.0,9.8695
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 1,76.0,9.5459
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 1,84.0,9.3428
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 1,92.0,9.1928
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 1,100.0,9.0605
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 2,28.0,10.701
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 2,36.0,10.2436
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 2,44.0,10.7814
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 2,52.0,11.2226
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 2,60.0,11.4356
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 2,68.0,11.7119
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 2,76.0,11.9274
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 2,84.0,12.043
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 2,92.0,11.983
+80RV,FAD,Ligand Protein-aligned RMSD,Replica 2,100.0,11.9357
+80RV,FAD,Ligand MolSA,Replica 1,28.0,489.0829
+80RV,FAD,Ligand MolSA,Replica 1,36.0,499.0655
+80RV,FAD,Ligand MolSA,Replica 1,44.0,497.3151
+80RV,FAD,Ligand MolSA,Replica 1,52.0,497.4967
+80RV,FAD,Ligand MolSA,Replica 1,60.0,497.5359
+80RV,FAD,Ligand MolSA,Replica 1,68.0,498.0869
+80RV,FAD,Ligand MolSA,Replica 1,76.0,498.5183
+80RV,FAD,Ligand MolSA,Replica 1,84.0,498.1461
+80RV,FAD,Ligand MolSA,Replica 1,92.0,498.3447
+80RV,FAD,Ligand MolSA,Replica 1,100.0,497.98
+80RV,FAD,Ligand MolSA,Replica 2,28.0,548.7202
+80RV,FAD,Ligand MolSA,Replica 2,36.0,550.8632
+80RV,FAD,Ligand MolSA,Replica 2,44.0,552.5723
+80RV,FAD,Ligand MolSA,Replica 2,52.0,554.1846
+80RV,FAD,Ligand MolSA,Replica 2,60.0,552.6873
+80RV,FAD,Ligand MolSA,Replica 2,68.0,552.3524
+80RV,FAD,Ligand MolSA,Replica 2,76.0,551.301
+80RV,FAD,Ligand MolSA,Replica 2,84.0,551.1487
+80RV,FAD,Ligand MolSA,Replica 2,92.0,552.037
+80RV,FAD,Ligand MolSA,Replica 2,100.0,552.1757
+80RV,FAD,Ligand PSA,Replica 1,28.0,493.0854
+80RV,FAD,Ligand PSA,Replica 1,36.0,487.0363
+80RV,FAD,Ligand PSA,Replica 1,44.0,485.8555
+80RV,FAD,Ligand PSA,Replica 1,52.0,486.1761
+80RV,FAD,Ligand PSA,Replica 1,60.0,488.2561
+80RV,FAD,Ligand PSA,Replica 1,68.0,490.2779
+80RV,FAD,Ligand PSA,Replica 1,76.0,492.1374
+80RV,FAD,Ligand PSA,Replica 1,84.0,492.8533
+80RV,FAD,Ligand PSA,Replica 1,92.0,493.6869
+80RV,FAD,Ligand PSA,Replica 1,100.0,494.2928
+80RV,FAD,Ligand PSA,Replica 2,28.0,529.2549
+80RV,FAD,Ligand PSA,Replica 2,36.0,532.7003
+80RV,FAD,Ligand PSA,Replica 2,44.0,528.2908
+80RV,FAD,Ligand PSA,Replica 2,52.0,526.9089
+80RV,FAD,Ligand PSA,Replica 2,60.0,526.054
+80RV,FAD,Ligand PSA,Replica 2,68.0,527.7106
+80RV,FAD,Ligand PSA,Replica 2,76.0,528.4626
+80RV,FAD,Ligand PSA,Replica 2,84.0,529.4679
+80RV,FAD,Ligand PSA,Replica 2,92.0,531.1302
+80RV,FAD,Ligand PSA,Replica 2,100.0,531.7562
+80RV,FAD,Protein Cα RMSD,Replica 1,28.0,1.7207
+80RV,FAD,Protein Cα RMSD,Replica 1,36.0,1.7327
+80RV,FAD,Protein Cα RMSD,Replica 1,44.0,1.7145
+80RV,FAD,Protein Cα RMSD,Replica 1,52.0,1.775
+80RV,FAD,Protein Cα RMSD,Replica 1,60.0,1.7949
+80RV,FAD,Protein Cα RMSD,Replica 1,68.0,1.7847
+80RV,FAD,Protein Cα RMSD,Replica 1,76.0,1.7396
+80RV,FAD,Protein Cα RMSD,Replica 1,84.0,1.7223
+80RV,FAD,Protein Cα RMSD,Replica 1,92.0,1.7321
+80RV,FAD,Protein Cα RMSD,Replica 1,100.0,1.7255
+80RV,FAD,Protein Cα RMSD,Replica 2,28.0,1.6974
+80RV,FAD,Protein Cα RMSD,Replica 2,36.0,1.7332
+80RV,FAD,Protein Cα RMSD,Replica 2,44.0,1.6974
+80RV,FAD,Protein Cα RMSD,Replica 2,52.0,1.7112
+80RV,FAD,Protein Cα RMSD,Replica 2,60.0,1.7163
+80RV,FAD,Protein Cα RMSD,Replica 2,68.0,1.6901
+80RV,FAD,Protein Cα RMSD,Replica 2,76.0,1.6969
+80RV,FAD,Protein Cα RMSD,Replica 2,84.0,1.7485
+80RV,FAD,Protein Cα RMSD,Replica 2,92.0,1.745
+80RV,FAD,Protein Cα RMSD,Replica 2,100.0,1.7271
+80RV,FAD,Ligand SASA,Replica 1,28.0,468.5829
+80RV,FAD,Ligand SASA,Replica 1,36.0,490.8799
+80RV,FAD,Ligand SASA,Replica 1,44.0,520.7383
+80RV,FAD,Ligand SASA,Replica 1,52.0,543.6812
+80RV,FAD,Ligand SASA,Replica 1,60.0,554.2416
+80RV,FAD,Ligand SASA,Replica 1,68.0,539.0893
+80RV,FAD,Ligand SASA,Replica 1,76.0,524.0427
+80RV,FAD,Ligand SASA,Replica 1,84.0,511.2423
+80RV,FAD,Ligand SASA,Replica 1,92.0,501.1094
+80RV,FAD,Ligand SASA,Replica 1,100.0,494.4499
+80RV,FAD,Ligand SASA,Replica 2,28.0,482.1189
+80RV,FAD,Ligand SASA,Replica 2,36.0,481.2859
+80RV,FAD,Ligand SASA,Replica 2,44.0,500.0885
+80RV,FAD,Ligand SASA,Replica 2,52.0,504.6023
+80RV,FAD,Ligand SASA,Replica 2,60.0,509.8052
+80RV,FAD,Ligand SASA,Replica 2,68.0,509.2628
+80RV,FAD,Ligand SASA,Replica 2,76.0,507.3289
+80RV,FAD,Ligand SASA,Replica 2,84.0,508.4976
+80RV,FAD,Ligand SASA,Replica 2,92.0,508.9491
+80RV,FAD,Ligand SASA,Replica 2,100.0,509.5707
+80RV,FAD,Intramolecular H-bonds,Replica 1,28.0,1.3704
+80RV,FAD,Intramolecular H-bonds,Replica 1,36.0,1.6335
+80RV,FAD,Intramolecular H-bonds,Replica 1,44.0,1.6515
+80RV,FAD,Intramolecular H-bonds,Replica 1,52.0,1.6262
+80RV,FAD,Intramolecular H-bonds,Replica 1,60.0,1.5312
+80RV,FAD,Intramolecular H-bonds,Replica 1,68.0,1.4553
+80RV,FAD,Intramolecular H-bonds,Replica 1,76.0,1.3654
+80RV,FAD,Intramolecular H-bonds,Replica 1,84.0,1.3027
+80RV,FAD,Intramolecular H-bonds,Replica 1,92.0,1.2552
+80RV,FAD,Intramolecular H-bonds,Replica 1,100.0,1.2547
+80RV,FAD,Intramolecular H-bonds,Replica 2,28.0,0.642
+80RV,FAD,Intramolecular H-bonds,Replica 2,36.0,0.5776
+80RV,FAD,Intramolecular H-bonds,Replica 2,44.0,0.7344
+80RV,FAD,Intramolecular H-bonds,Replica 2,52.0,1.0156
+80RV,FAD,Intramolecular H-bonds,Replica 2,60.0,1.1845
+80RV,FAD,Intramolecular H-bonds,Replica 2,68.0,1.2557
+80RV,FAD,Intramolecular H-bonds,Replica 2,76.0,1.3155
+80RV,FAD,Intramolecular H-bonds,Replica 2,84.0,1.3588
+80RV,FAD,Intramolecular H-bonds,Replica 2,92.0,1.3939
+80RV,FAD,Intramolecular H-bonds,Replica 2,100.0,1.4107
+80RV,FAD,Ligand rGyr,Replica 1,28.0,4.5029
+80RV,FAD,Ligand rGyr,Replica 1,36.0,4.63
+80RV,FAD,Ligand rGyr,Replica 1,44.0,4.6183
+80RV,FAD,Ligand rGyr,Replica 1,52.0,4.6204
+80RV,FAD,Ligand rGyr,Replica 1,60.0,4.6193
+80RV,FAD,Ligand rGyr,Replica 1,68.0,4.6285
+80RV,FAD,Ligand rGyr,Replica 1,76.0,4.6351
+80RV,FAD,Ligand rGyr,Replica 1,84.0,4.6361
+80RV,FAD,Ligand rGyr,Replica 1,92.0,4.6392
+80RV,FAD,Ligand rGyr,Replica 1,100.0,4.6326
+80RV,FAD,Ligand rGyr,Replica 2,28.0,5.298
+80RV,FAD,Ligand rGyr,Replica 2,36.0,5.277
+80RV,FAD,Ligand rGyr,Replica 2,44.0,5.294
+80RV,FAD,Ligand rGyr,Replica 2,52.0,5.3315
+80RV,FAD,Ligand rGyr,Replica 2,60.0,5.3334
+80RV,FAD,Ligand rGyr,Replica 2,68.0,5.3299
+80RV,FAD,Ligand rGyr,Replica 2,76.0,5.3204
+80RV,FAD,Ligand rGyr,Replica 2,84.0,5.3201
+80RV,FAD,Ligand rGyr,Replica 2,92.0,5.3308
+80RV,FAD,Ligand rGyr,Replica 2,100.0,5.3357
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 1,28.0,2.2577
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 1,36.0,2.2951
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 1,44.0,2.267
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 1,52.0,2.282
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 1,60.0,2.4268
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 1,68.0,2.5678
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 1,76.0,2.681
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 1,84.0,2.7825
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 1,92.0,2.8184
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 1,100.0,2.8471
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 2,28.0,3.6077
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 2,36.0,3.6187
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 2,44.0,3.606
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 2,52.0,3.6359
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 2,60.0,3.6395
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 2,68.0,3.6369
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 2,76.0,3.6206
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 2,84.0,3.5994
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 2,92.0,3.5883
+8B07,J01-05,Ligand Self-aligned RMSD,Replica 2,100.0,3.5745
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 1,28.0,4.9207
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 1,36.0,4.9232
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 1,44.0,4.8567
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 1,52.0,4.7031
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 1,60.0,4.7016
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 1,68.0,4.7265
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 1,76.0,4.8924
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 1,84.0,5.0157
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 1,92.0,5.1609
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 1,100.0,5.2904
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 2,28.0,8.4523
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 2,36.0,8.565
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 2,44.0,8.5937
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 2,52.0,8.5663
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 2,60.0,8.4743
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 2,68.0,8.4078
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 2,76.0,8.3755
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 2,84.0,8.4361
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 2,92.0,8.3878
+8B07,J01-05,Ligand Protein-aligned RMSD,Replica 2,100.0,8.3371
+8B07,J01-05,Ligand MolSA,Replica 1,28.0,615.2307
+8B07,J01-05,Ligand MolSA,Replica 1,36.0,617.2513
+8B07,J01-05,Ligand MolSA,Replica 1,44.0,618.4616
+8B07,J01-05,Ligand MolSA,Replica 1,52.0,617.9676
+8B07,J01-05,Ligand MolSA,Replica 1,60.0,615.922
+8B07,J01-05,Ligand MolSA,Replica 1,68.0,614.7966
+8B07,J01-05,Ligand MolSA,Replica 1,76.0,613.289
+8B07,J01-05,Ligand MolSA,Replica 1,84.0,612.373
+8B07,J01-05,Ligand MolSA,Replica 1,92.0,611.5763
+8B07,J01-05,Ligand MolSA,Replica 1,100.0,611.147
+8B07,J01-05,Ligand MolSA,Replica 2,28.0,614.775
+8B07,J01-05,Ligand MolSA,Replica 2,36.0,613.2006
+8B07,J01-05,Ligand MolSA,Replica 2,44.0,612.7806
+8B07,J01-05,Ligand MolSA,Replica 2,52.0,613.2936
+8B07,J01-05,Ligand MolSA,Replica 2,60.0,613.413
+8B07,J01-05,Ligand MolSA,Replica 2,68.0,612.9274
+8B07,J01-05,Ligand MolSA,Replica 2,76.0,612.3613
+8B07,J01-05,Ligand MolSA,Replica 2,84.0,612.2235
+8B07,J01-05,Ligand MolSA,Replica 2,92.0,612.0095
+8B07,J01-05,Ligand MolSA,Replica 2,100.0,611.564
+8B07,J01-05,Ligand PSA,Replica 1,28.0,765.8574
+8B07,J01-05,Ligand PSA,Replica 1,36.0,764.0983
+8B07,J01-05,Ligand PSA,Replica 1,44.0,764.7283
+8B07,J01-05,Ligand PSA,Replica 1,52.0,763.9663
+8B07,J01-05,Ligand PSA,Replica 1,60.0,761.4339
+8B07,J01-05,Ligand PSA,Replica 1,68.0,760.3252
+8B07,J01-05,Ligand PSA,Replica 1,76.0,759.7488
+8B07,J01-05,Ligand PSA,Replica 1,84.0,759.4
+8B07,J01-05,Ligand PSA,Replica 1,92.0,759.0413
+8B07,J01-05,Ligand PSA,Replica 1,100.0,758.7342
+8B07,J01-05,Ligand PSA,Replica 2,28.0,755.0784
+8B07,J01-05,Ligand PSA,Replica 2,36.0,752.9057
+8B07,J01-05,Ligand PSA,Replica 2,44.0,752.8942
+8B07,J01-05,Ligand PSA,Replica 2,52.0,753.9729
+8B07,J01-05,Ligand PSA,Replica 2,60.0,754.3216
+8B07,J01-05,Ligand PSA,Replica 2,68.0,754.3164
+8B07,J01-05,Ligand PSA,Replica 2,76.0,753.5913
+8B07,J01-05,Ligand PSA,Replica 2,84.0,753.3159
+8B07,J01-05,Ligand PSA,Replica 2,92.0,753.0061
+8B07,J01-05,Ligand PSA,Replica 2,100.0,752.0772
+8B07,J01-05,Protein Cα RMSD,Replica 1,28.0,1.9046
+8B07,J01-05,Protein Cα RMSD,Replica 1,36.0,1.9282
+8B07,J01-05,Protein Cα RMSD,Replica 1,44.0,1.9681
+8B07,J01-05,Protein Cα RMSD,Replica 1,52.0,1.9834
+8B07,J01-05,Protein Cα RMSD,Replica 1,60.0,1.97
+8B07,J01-05,Protein Cα RMSD,Replica 1,68.0,1.9658
+8B07,J01-05,Protein Cα RMSD,Replica 1,76.0,1.9501
+8B07,J01-05,Protein Cα RMSD,Replica 1,84.0,1.9499
+8B07,J01-05,Protein Cα RMSD,Replica 1,92.0,1.9495
+8B07,J01-05,Protein Cα RMSD,Replica 1,100.0,1.9677
+8B07,J01-05,Protein Cα RMSD,Replica 2,28.0,1.5532
+8B07,J01-05,Protein Cα RMSD,Replica 2,36.0,1.6459
+8B07,J01-05,Protein Cα RMSD,Replica 2,44.0,1.7128
+8B07,J01-05,Protein Cα RMSD,Replica 2,52.0,1.736
+8B07,J01-05,Protein Cα RMSD,Replica 2,60.0,1.7127
+8B07,J01-05,Protein Cα RMSD,Replica 2,68.0,1.6868
+8B07,J01-05,Protein Cα RMSD,Replica 2,76.0,1.6745
+8B07,J01-05,Protein Cα RMSD,Replica 2,84.0,1.6357
+8B07,J01-05,Protein Cα RMSD,Replica 2,92.0,1.6142
+8B07,J01-05,Protein Cα RMSD,Replica 2,100.0,1.5998
+8B07,J01-05,Ligand SASA,Replica 1,28.0,283.3159
+8B07,J01-05,Ligand SASA,Replica 1,36.0,282.7761
+8B07,J01-05,Ligand SASA,Replica 1,44.0,279.5264
+8B07,J01-05,Ligand SASA,Replica 1,52.0,282.4446
+8B07,J01-05,Ligand SASA,Replica 1,60.0,286.7595
+8B07,J01-05,Ligand SASA,Replica 1,68.0,292.3086
+8B07,J01-05,Ligand SASA,Replica 1,76.0,307.1053
+8B07,J01-05,Ligand SASA,Replica 1,84.0,317.8774
+8B07,J01-05,Ligand SASA,Replica 1,92.0,337.6841
+8B07,J01-05,Ligand SASA,Replica 1,100.0,355.0009
+8B07,J01-05,Ligand SASA,Replica 2,28.0,466.4835
+8B07,J01-05,Ligand SASA,Replica 2,36.0,469.5973
+8B07,J01-05,Ligand SASA,Replica 2,44.0,465.6912
+8B07,J01-05,Ligand SASA,Replica 2,52.0,462.7173
+8B07,J01-05,Ligand SASA,Replica 2,60.0,471.1763
+8B07,J01-05,Ligand SASA,Replica 2,68.0,485.8997
+8B07,J01-05,Ligand SASA,Replica 2,76.0,498.4256
+8B07,J01-05,Ligand SASA,Replica 2,84.0,509.7538
+8B07,J01-05,Ligand SASA,Replica 2,92.0,512.4282
+8B07,J01-05,Ligand SASA,Replica 2,100.0,509.2401
+8B07,J01-05,Intramolecular H-bonds,Replica 1,28.0,0.0123
+8B07,J01-05,Intramolecular H-bonds,Replica 1,36.0,0.0186
+8B07,J01-05,Intramolecular H-bonds,Replica 1,44.0,0.0124
+8B07,J01-05,Intramolecular H-bonds,Replica 1,52.0,0.0218
+8B07,J01-05,Intramolecular H-bonds,Replica 1,60.0,0.0224
+8B07,J01-05,Intramolecular H-bonds,Replica 1,68.0,0.0187
+8B07,J01-05,Intramolecular H-bonds,Replica 1,76.0,0.016
+8B07,J01-05,Intramolecular H-bonds,Replica 1,84.0,0.014
+8B07,J01-05,Intramolecular H-bonds,Replica 1,92.0,0.0139
+8B07,J01-05,Intramolecular H-bonds,Replica 1,100.0,0.0125
+8B07,J01-05,Intramolecular H-bonds,Replica 2,28.0,0.0
+8B07,J01-05,Intramolecular H-bonds,Replica 2,36.0,0.0
+8B07,J01-05,Intramolecular H-bonds,Replica 2,44.0,0.0
+8B07,J01-05,Intramolecular H-bonds,Replica 2,52.0,0.0
+8B07,J01-05,Intramolecular H-bonds,Replica 2,60.0,0.0
+8B07,J01-05,Intramolecular H-bonds,Replica 2,68.0,0.0
+8B07,J01-05,Intramolecular H-bonds,Replica 2,76.0,0.0018
+8B07,J01-05,Intramolecular H-bonds,Replica 2,84.0,0.0016
+8B07,J01-05,Intramolecular H-bonds,Replica 2,92.0,0.0014
+8B07,J01-05,Intramolecular H-bonds,Replica 2,100.0,0.0012
+8B07,J01-05,Ligand rGyr,Replica 1,28.0,6.0218
+8B07,J01-05,Ligand rGyr,Replica 1,36.0,6.0513
+8B07,J01-05,Ligand rGyr,Replica 1,44.0,6.0501
+8B07,J01-05,Ligand rGyr,Replica 1,52.0,6.0251
+8B07,J01-05,Ligand rGyr,Replica 1,60.0,6.0135
+8B07,J01-05,Ligand rGyr,Replica 1,68.0,6.0154
+8B07,J01-05,Ligand rGyr,Replica 1,76.0,6.022
+8B07,J01-05,Ligand rGyr,Replica 1,84.0,6.028
+8B07,J01-05,Ligand rGyr,Replica 1,92.0,6.0261
+8B07,J01-05,Ligand rGyr,Replica 1,100.0,6.0224
+8B07,J01-05,Ligand rGyr,Replica 2,28.0,6.0353
+8B07,J01-05,Ligand rGyr,Replica 2,36.0,6.0148
+8B07,J01-05,Ligand rGyr,Replica 2,44.0,6.0152
+8B07,J01-05,Ligand rGyr,Replica 2,52.0,6.0319
+8B07,J01-05,Ligand rGyr,Replica 2,60.0,6.0362
+8B07,J01-05,Ligand rGyr,Replica 2,68.0,6.0377
+8B07,J01-05,Ligand rGyr,Replica 2,76.0,6.0388
+8B07,J01-05,Ligand rGyr,Replica 2,84.0,6.0395
+8B07,J01-05,Ligand rGyr,Replica 2,92.0,6.0402
+8B07,J01-05,Ligand rGyr,Replica 2,100.0,6.037
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 1,28.0,2.2969
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 1,36.0,2.6696
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 1,44.0,2.7835
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 1,52.0,2.7886
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 1,60.0,2.7942
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 1,68.0,2.7825
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 1,76.0,2.7738
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 1,84.0,2.742
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 1,92.0,2.7156
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 1,100.0,2.7021
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 2,28.0,2.0246
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 2,36.0,1.97
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 2,44.0,1.9671
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 2,52.0,1.9775
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 2,60.0,2.2231
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 2,68.0,2.2988
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 2,76.0,2.3278
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 2,84.0,2.3631
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 2,92.0,2.3627
+9LIL,J02-11,Ligand Self-aligned RMSD,Replica 2,100.0,2.3585
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 1,28.0,6.2151
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 1,36.0,5.657
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 1,44.0,5.3487
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 1,52.0,5.1431
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 1,60.0,4.8868
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 1,68.0,4.7047
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 1,76.0,4.5954
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 1,84.0,4.5138
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 1,92.0,4.4507
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 1,100.0,4.3901
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 2,28.0,9.6272
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 2,36.0,9.3846
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 2,44.0,9.3453
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 2,52.0,9.0293
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 2,60.0,8.841
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 2,68.0,8.3906
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 2,76.0,8.3174
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 2,84.0,8.3667
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 2,92.0,8.2955
+9LIL,J02-11,Ligand Protein-aligned RMSD,Replica 2,100.0,8.1709
+9LIL,J02-11,Ligand MolSA,Replica 1,28.0,324.7201
+9LIL,J02-11,Ligand MolSA,Replica 1,36.0,325.2809
+9LIL,J02-11,Ligand MolSA,Replica 1,44.0,325.2791
+9LIL,J02-11,Ligand MolSA,Replica 1,52.0,325.3886
+9LIL,J02-11,Ligand MolSA,Replica 1,60.0,325.3786
+9LIL,J02-11,Ligand MolSA,Replica 1,68.0,325.3495
+9LIL,J02-11,Ligand MolSA,Replica 1,76.0,325.4505
+9LIL,J02-11,Ligand MolSA,Replica 1,84.0,325.4947
+9LIL,J02-11,Ligand MolSA,Replica 1,92.0,325.512
+9LIL,J02-11,Ligand MolSA,Replica 1,100.0,325.4872
+9LIL,J02-11,Ligand MolSA,Replica 2,28.0,323.6056
+9LIL,J02-11,Ligand MolSA,Replica 2,36.0,323.9288
+9LIL,J02-11,Ligand MolSA,Replica 2,44.0,323.7491
+9LIL,J02-11,Ligand MolSA,Replica 2,52.0,323.7874
+9LIL,J02-11,Ligand MolSA,Replica 2,60.0,324.4062
+9LIL,J02-11,Ligand MolSA,Replica 2,68.0,324.6204
+9LIL,J02-11,Ligand MolSA,Replica 2,76.0,324.3834
+9LIL,J02-11,Ligand MolSA,Replica 2,84.0,324.5514
+9LIL,J02-11,Ligand MolSA,Replica 2,92.0,324.5905
+9LIL,J02-11,Ligand MolSA,Replica 2,100.0,324.6504
+9LIL,J02-11,Ligand PSA,Replica 1,28.0,325.0876
+9LIL,J02-11,Ligand PSA,Replica 1,36.0,319.3597
+9LIL,J02-11,Ligand PSA,Replica 1,44.0,317.248
+9LIL,J02-11,Ligand PSA,Replica 1,52.0,316.4253
+9LIL,J02-11,Ligand PSA,Replica 1,60.0,315.5732
+9LIL,J02-11,Ligand PSA,Replica 1,68.0,314.8546
+9LIL,J02-11,Ligand PSA,Replica 1,76.0,314.583
+9LIL,J02-11,Ligand PSA,Replica 1,84.0,314.3728
+9LIL,J02-11,Ligand PSA,Replica 1,92.0,314.2326
+9LIL,J02-11,Ligand PSA,Replica 1,100.0,314.1062
+9LIL,J02-11,Ligand PSA,Replica 2,28.0,323.8338
+9LIL,J02-11,Ligand PSA,Replica 2,36.0,323.9933
+9LIL,J02-11,Ligand PSA,Replica 2,44.0,324.5521
+9LIL,J02-11,Ligand PSA,Replica 2,52.0,324.2507
+9LIL,J02-11,Ligand PSA,Replica 2,60.0,322.8605
+9LIL,J02-11,Ligand PSA,Replica 2,68.0,321.4905
+9LIL,J02-11,Ligand PSA,Replica 2,76.0,320.2594
+9LIL,J02-11,Ligand PSA,Replica 2,84.0,319.4802
+9LIL,J02-11,Ligand PSA,Replica 2,92.0,318.9347
+9LIL,J02-11,Ligand PSA,Replica 2,100.0,318.4326
+9LIL,J02-11,Protein Cα RMSD,Replica 1,28.0,3.2249
+9LIL,J02-11,Protein Cα RMSD,Replica 1,36.0,3.2821
+9LIL,J02-11,Protein Cα RMSD,Replica 1,44.0,3.318
+9LIL,J02-11,Protein Cα RMSD,Replica 1,52.0,3.3618
+9LIL,J02-11,Protein Cα RMSD,Replica 1,60.0,3.3435
+9LIL,J02-11,Protein Cα RMSD,Replica 1,68.0,3.318
+9LIL,J02-11,Protein Cα RMSD,Replica 1,76.0,3.3061
+9LIL,J02-11,Protein Cα RMSD,Replica 1,84.0,3.3066
+9LIL,J02-11,Protein Cα RMSD,Replica 1,92.0,3.3155
+9LIL,J02-11,Protein Cα RMSD,Replica 1,100.0,3.3171
+9LIL,J02-11,Protein Cα RMSD,Replica 2,28.0,2.4213
+9LIL,J02-11,Protein Cα RMSD,Replica 2,36.0,2.5698
+9LIL,J02-11,Protein Cα RMSD,Replica 2,44.0,2.6741
+9LIL,J02-11,Protein Cα RMSD,Replica 2,52.0,2.9449
+9LIL,J02-11,Protein Cα RMSD,Replica 2,60.0,3.0914
+9LIL,J02-11,Protein Cα RMSD,Replica 2,68.0,3.176
+9LIL,J02-11,Protein Cα RMSD,Replica 2,76.0,3.3303
+9LIL,J02-11,Protein Cα RMSD,Replica 2,84.0,3.4153
+9LIL,J02-11,Protein Cα RMSD,Replica 2,92.0,3.4665
+9LIL,J02-11,Protein Cα RMSD,Replica 2,100.0,3.5015
+9LIL,J02-11,Ligand SASA,Replica 1,28.0,233.7625
+9LIL,J02-11,Ligand SASA,Replica 1,36.0,232.4034
+9LIL,J02-11,Ligand SASA,Replica 1,44.0,235.2706
+9LIL,J02-11,Ligand SASA,Replica 1,52.0,234.9189
+9LIL,J02-11,Ligand SASA,Replica 1,60.0,226.1207
+9LIL,J02-11,Ligand SASA,Replica 1,68.0,220.8123
+9LIL,J02-11,Ligand SASA,Replica 1,76.0,220.447
+9LIL,J02-11,Ligand SASA,Replica 1,84.0,222.642
+9LIL,J02-11,Ligand SASA,Replica 1,92.0,221.7199
+9LIL,J02-11,Ligand SASA,Replica 1,100.0,222.045
+9LIL,J02-11,Ligand SASA,Replica 2,28.0,324.2066
+9LIL,J02-11,Ligand SASA,Replica 2,36.0,323.2536
+9LIL,J02-11,Ligand SASA,Replica 2,44.0,316.7763
+9LIL,J02-11,Ligand SASA,Replica 2,52.0,321.4905
+9LIL,J02-11,Ligand SASA,Replica 2,60.0,330.7124
+9LIL,J02-11,Ligand SASA,Replica 2,68.0,322.0466
+9LIL,J02-11,Ligand SASA,Replica 2,76.0,319.3811
+9LIL,J02-11,Ligand SASA,Replica 2,84.0,319.1367
+9LIL,J02-11,Ligand SASA,Replica 2,92.0,321.8628
+9LIL,J02-11,Ligand SASA,Replica 2,100.0,322.1715
+9LIL,J02-11,Intramolecular H-bonds,Replica 1,28.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 1,36.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 1,44.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 1,52.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 1,60.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 1,68.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 1,76.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 1,84.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 1,92.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 1,100.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 2,28.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 2,36.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 2,44.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 2,52.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 2,60.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 2,68.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 2,76.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 2,84.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 2,92.0,0.0
+9LIL,J02-11,Intramolecular H-bonds,Replica 2,100.0,0.0
+9LIL,J02-11,Ligand rGyr,Replica 1,28.0,4.8329
+9LIL,J02-11,Ligand rGyr,Replica 1,36.0,5.0579
+9LIL,J02-11,Ligand rGyr,Replica 1,44.0,5.1372
+9LIL,J02-11,Ligand rGyr,Replica 1,52.0,5.169
+9LIL,J02-11,Ligand rGyr,Replica 1,60.0,5.1886
+9LIL,J02-11,Ligand rGyr,Replica 1,68.0,5.1979
+9LIL,J02-11,Ligand rGyr,Replica 1,76.0,5.2015
+9LIL,J02-11,Ligand rGyr,Replica 1,84.0,5.1906
+9LIL,J02-11,Ligand rGyr,Replica 1,92.0,5.1814
+9LIL,J02-11,Ligand rGyr,Replica 1,100.0,5.1821
+9LIL,J02-11,Ligand rGyr,Replica 2,28.0,4.566
+9LIL,J02-11,Ligand rGyr,Replica 2,36.0,4.5797
+9LIL,J02-11,Ligand rGyr,Replica 2,44.0,4.5669
+9LIL,J02-11,Ligand rGyr,Replica 2,52.0,4.5787
+9LIL,J02-11,Ligand rGyr,Replica 2,60.0,4.6922
+9LIL,J02-11,Ligand rGyr,Replica 2,68.0,4.7233
+9LIL,J02-11,Ligand rGyr,Replica 2,76.0,4.6921
+9LIL,J02-11,Ligand rGyr,Replica 2,84.0,4.6885
+9LIL,J02-11,Ligand rGyr,Replica 2,92.0,4.6744
+9LIL,J02-11,Ligand rGyr,Replica 2,100.0,4.6656
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 1,28.0,3.4732
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 1,36.0,3.7006
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 1,44.0,3.8249
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 1,52.0,3.7159
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 1,60.0,3.5607
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 1,68.0,3.4513
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 1,76.0,3.363
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 1,84.0,3.3136
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 1,92.0,3.268
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 1,100.0,3.2429
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 2,28.0,3.7693
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 2,36.0,3.7966
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 2,44.0,3.8143
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 2,52.0,3.8773
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 2,60.0,3.9165
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 2,68.0,3.9126
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 2,76.0,3.8345
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 2,84.0,3.7937
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 2,92.0,3.7986
+80RV,J02_14,Ligand Self-aligned RMSD,Replica 2,100.0,3.7977
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 1,28.0,6.4292
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 1,36.0,7.8602
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 1,44.0,8.6341
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 1,52.0,8.6344
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 1,60.0,8.435
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 1,68.0,8.2872
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 1,76.0,8.1971
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 1,84.0,8.1601
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 1,92.0,8.1708
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 1,100.0,8.1719
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 2,28.0,9.3496
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 2,36.0,9.9208
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 2,44.0,10.1146
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 2,52.0,10.1002
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 2,60.0,10.0301
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 2,68.0,10.0633
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 2,76.0,10.027
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 2,84.0,10.092
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 2,92.0,10.0835
+80RV,J02_14,Ligand Protein-aligned RMSD,Replica 2,100.0,10.0377
+80RV,J02_14,Ligand MolSA,Replica 1,28.0,471.2362
+80RV,J02_14,Ligand MolSA,Replica 1,36.0,472.9639
+80RV,J02_14,Ligand MolSA,Replica 1,44.0,473.9841
+80RV,J02_14,Ligand MolSA,Replica 1,52.0,473.9023
+80RV,J02_14,Ligand MolSA,Replica 1,60.0,473.6701
+80RV,J02_14,Ligand MolSA,Replica 1,68.0,473.456
+80RV,J02_14,Ligand MolSA,Replica 1,76.0,472.7185
+80RV,J02_14,Ligand MolSA,Replica 1,84.0,472.5097
+80RV,J02_14,Ligand MolSA,Replica 1,92.0,472.47
+80RV,J02_14,Ligand MolSA,Replica 1,100.0,472.4781
+80RV,J02_14,Ligand MolSA,Replica 2,28.0,478.4606
+80RV,J02_14,Ligand MolSA,Replica 2,36.0,478.3429
+80RV,J02_14,Ligand MolSA,Replica 2,44.0,478.364
+80RV,J02_14,Ligand MolSA,Replica 2,52.0,477.9258
+80RV,J02_14,Ligand MolSA,Replica 2,60.0,477.7313
+80RV,J02_14,Ligand MolSA,Replica 2,68.0,477.5076
+80RV,J02_14,Ligand MolSA,Replica 2,76.0,476.7583
+80RV,J02_14,Ligand MolSA,Replica 2,84.0,476.3494
+80RV,J02_14,Ligand MolSA,Replica 2,92.0,476.1814
+80RV,J02_14,Ligand MolSA,Replica 2,100.0,476.1622
+80RV,J02_14,Ligand PSA,Replica 1,28.0,465.4006
+80RV,J02_14,Ligand PSA,Replica 1,36.0,465.9171
+80RV,J02_14,Ligand PSA,Replica 1,44.0,467.4905
+80RV,J02_14,Ligand PSA,Replica 1,52.0,467.6638
+80RV,J02_14,Ligand PSA,Replica 1,60.0,467.475
+80RV,J02_14,Ligand PSA,Replica 1,68.0,467.0798
+80RV,J02_14,Ligand PSA,Replica 1,76.0,466.4033
+80RV,J02_14,Ligand PSA,Replica 1,84.0,464.9757
+80RV,J02_14,Ligand PSA,Replica 1,92.0,465.0077
+80RV,J02_14,Ligand PSA,Replica 1,100.0,465.3242
+80RV,J02_14,Ligand PSA,Replica 2,28.0,472.624
+80RV,J02_14,Ligand PSA,Replica 2,36.0,472.6404
+80RV,J02_14,Ligand PSA,Replica 2,44.0,472.4447
+80RV,J02_14,Ligand PSA,Replica 2,52.0,470.7002
+80RV,J02_14,Ligand PSA,Replica 2,60.0,469.7589
+80RV,J02_14,Ligand PSA,Replica 2,68.0,469.22
+80RV,J02_14,Ligand PSA,Replica 2,76.0,468.2401
+80RV,J02_14,Ligand PSA,Replica 2,84.0,467.2949
+80RV,J02_14,Ligand PSA,Replica 2,92.0,466.4774
+80RV,J02_14,Ligand PSA,Replica 2,100.0,466.2637
+80RV,J02_14,Protein Cα RMSD,Replica 1,28.0,1.4709
+80RV,J02_14,Protein Cα RMSD,Replica 1,36.0,1.524
+80RV,J02_14,Protein Cα RMSD,Replica 1,44.0,1.5717
+80RV,J02_14,Protein Cα RMSD,Replica 1,52.0,1.6186
+80RV,J02_14,Protein Cα RMSD,Replica 1,60.0,1.6037
+80RV,J02_14,Protein Cα RMSD,Replica 1,68.0,1.639
+80RV,J02_14,Protein Cα RMSD,Replica 1,76.0,1.6451
+80RV,J02_14,Protein Cα RMSD,Replica 1,84.0,1.624
+80RV,J02_14,Protein Cα RMSD,Replica 1,92.0,1.6185
+80RV,J02_14,Protein Cα RMSD,Replica 1,100.0,1.6217
+80RV,J02_14,Protein Cα RMSD,Replica 2,28.0,1.572
+80RV,J02_14,Protein Cα RMSD,Replica 2,36.0,1.7176
+80RV,J02_14,Protein Cα RMSD,Replica 2,44.0,1.7266
+80RV,J02_14,Protein Cα RMSD,Replica 2,52.0,1.7112
+80RV,J02_14,Protein Cα RMSD,Replica 2,60.0,1.713
+80RV,J02_14,Protein Cα RMSD,Replica 2,68.0,1.7057
+80RV,J02_14,Protein Cα RMSD,Replica 2,76.0,1.6949
+80RV,J02_14,Protein Cα RMSD,Replica 2,84.0,1.6786
+80RV,J02_14,Protein Cα RMSD,Replica 2,92.0,1.6807
+80RV,J02_14,Protein Cα RMSD,Replica 2,100.0,1.6758
+80RV,J02_14,Ligand SASA,Replica 1,28.0,464.7595
+80RV,J02_14,Ligand SASA,Replica 1,36.0,484.7122
+80RV,J02_14,Ligand SASA,Replica 1,44.0,502.2074
+80RV,J02_14,Ligand SASA,Replica 1,52.0,499.1281
+80RV,J02_14,Ligand SASA,Replica 1,60.0,487.7938
+80RV,J02_14,Ligand SASA,Replica 1,68.0,480.4166
+80RV,J02_14,Ligand SASA,Replica 1,76.0,475.5801
+80RV,J02_14,Ligand SASA,Replica 1,84.0,473.3676
+80RV,J02_14,Ligand SASA,Replica 1,92.0,469.5167
+80RV,J02_14,Ligand SASA,Replica 1,100.0,467.5178
+80RV,J02_14,Ligand SASA,Replica 2,28.0,442.5471
+80RV,J02_14,Ligand SASA,Replica 2,36.0,415.1852
+80RV,J02_14,Ligand SASA,Replica 2,44.0,401.631
+80RV,J02_14,Ligand SASA,Replica 2,52.0,421.9813
+80RV,J02_14,Ligand SASA,Replica 2,60.0,437.191
+80RV,J02_14,Ligand SASA,Replica 2,68.0,451.2397
+80RV,J02_14,Ligand SASA,Replica 2,76.0,452.2973
+80RV,J02_14,Ligand SASA,Replica 2,84.0,453.9359
+80RV,J02_14,Ligand SASA,Replica 2,92.0,459.8402
+80RV,J02_14,Ligand SASA,Replica 2,100.0,461.267
+80RV,J02_14,Intramolecular H-bonds,Replica 1,28.0,0.358
+80RV,J02_14,Intramolecular H-bonds,Replica 1,36.0,0.3789
+80RV,J02_14,Intramolecular H-bonds,Replica 1,44.0,0.2988
+80RV,J02_14,Intramolecular H-bonds,Replica 1,52.0,0.2679
+80RV,J02_14,Intramolecular H-bonds,Replica 1,60.0,0.2569
+80RV,J02_14,Intramolecular H-bonds,Replica 1,68.0,0.2557
+80RV,J02_14,Intramolecular H-bonds,Replica 1,76.0,0.2941
+80RV,J02_14,Intramolecular H-bonds,Replica 1,84.0,0.3588
+80RV,J02_14,Intramolecular H-bonds,Replica 1,92.0,0.3467
+80RV,J02_14,Intramolecular H-bonds,Replica 1,100.0,0.3271
+80RV,J02_14,Intramolecular H-bonds,Replica 2,28.0,0.037
+80RV,J02_14,Intramolecular H-bonds,Replica 2,36.0,0.0311
+80RV,J02_14,Intramolecular H-bonds,Replica 2,44.0,0.0332
+80RV,J02_14,Intramolecular H-bonds,Replica 2,52.0,0.081
+80RV,J02_14,Intramolecular H-bonds,Replica 2,60.0,0.1197
+80RV,J02_14,Intramolecular H-bonds,Replica 2,68.0,0.1663
+80RV,J02_14,Intramolecular H-bonds,Replica 2,76.0,0.1925
+80RV,J02_14,Intramolecular H-bonds,Replica 2,84.0,0.2574
+80RV,J02_14,Intramolecular H-bonds,Replica 2,92.0,0.3037
+80RV,J02_14,Intramolecular H-bonds,Replica 2,100.0,0.3196
+80RV,J02_14,Ligand rGyr,Replica 1,28.0,6.5743
+80RV,J02_14,Ligand rGyr,Replica 1,36.0,6.8011
+80RV,J02_14,Ligand rGyr,Replica 1,44.0,6.8813
+80RV,J02_14,Ligand rGyr,Replica 1,52.0,6.8216
+80RV,J02_14,Ligand rGyr,Replica 1,60.0,6.7267
+80RV,J02_14,Ligand rGyr,Replica 1,68.0,6.6569
+80RV,J02_14,Ligand rGyr,Replica 1,76.0,6.5802
+80RV,J02_14,Ligand rGyr,Replica 1,84.0,6.5503
+80RV,J02_14,Ligand rGyr,Replica 1,92.0,6.5274
+80RV,J02_14,Ligand rGyr,Replica 1,100.0,6.5128
+80RV,J02_14,Ligand rGyr,Replica 2,28.0,7.1472
+80RV,J02_14,Ligand rGyr,Replica 2,36.0,7.1452
+80RV,J02_14,Ligand rGyr,Replica 2,44.0,7.1448
+80RV,J02_14,Ligand rGyr,Replica 2,52.0,7.1725
+80RV,J02_14,Ligand rGyr,Replica 2,60.0,7.1872
+80RV,J02_14,Ligand rGyr,Replica 2,68.0,7.1749
+80RV,J02_14,Ligand rGyr,Replica 2,76.0,7.0728
+80RV,J02_14,Ligand rGyr,Replica 2,84.0,7.0378
+80RV,J02_14,Ligand rGyr,Replica 2,92.0,7.0467
+80RV,J02_14,Ligand rGyr,Replica 2,100.0,7.0479
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 1,28.0,1.8011
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 1,36.0,1.8144
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 1,44.0,1.8884
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 1,52.0,1.9268
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 1,60.0,1.95
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 1,68.0,1.9587
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 1,76.0,1.9648
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 1,84.0,1.9641
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 1,92.0,1.9586
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 1,100.0,1.9532
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 2,28.0,1.8187
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 2,36.0,1.7948
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 2,44.0,1.7585
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 2,52.0,1.7527
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 2,60.0,1.7586
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 2,68.0,1.7678
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 2,76.0,1.7833
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 2,84.0,1.7919
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 2,92.0,1.8098
+8B07,J08-51,Ligand Self-aligned RMSD,Replica 2,100.0,1.8313
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 1,28.0,8.0348
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 1,36.0,7.2673
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 1,44.0,6.4067
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 1,52.0,6.0165
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 1,60.0,5.8965
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 1,68.0,5.7498
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 1,76.0,5.6838
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 1,84.0,5.6245
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 1,92.0,5.5581
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 1,100.0,5.5378
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 2,28.0,4.7794
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 2,36.0,4.8283
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 2,44.0,4.9969
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 2,52.0,5.1087
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 2,60.0,5.3096
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 2,68.0,5.3918
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 2,76.0,5.4194
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 2,84.0,5.2987
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 2,92.0,5.2333
+8B07,J08-51,Ligand Protein-aligned RMSD,Replica 2,100.0,5.1799
+8B07,J08-51,Ligand MolSA,Replica 1,28.0,596.2174
+8B07,J08-51,Ligand MolSA,Replica 1,36.0,597.1069
+8B07,J08-51,Ligand MolSA,Replica 1,44.0,595.0988
+8B07,J08-51,Ligand MolSA,Replica 1,52.0,594.8208
+8B07,J08-51,Ligand MolSA,Replica 1,60.0,594.4719
+8B07,J08-51,Ligand MolSA,Replica 1,68.0,594.6204
+8B07,J08-51,Ligand MolSA,Replica 1,76.0,594.2618
+8B07,J08-51,Ligand MolSA,Replica 1,84.0,594.3788
+8B07,J08-51,Ligand MolSA,Replica 1,92.0,594.6651
+8B07,J08-51,Ligand MolSA,Replica 1,100.0,594.795
+8B07,J08-51,Ligand MolSA,Replica 2,28.0,597.4802
+8B07,J08-51,Ligand MolSA,Replica 2,36.0,598.591
+8B07,J08-51,Ligand MolSA,Replica 2,44.0,598.272
+8B07,J08-51,Ligand MolSA,Replica 2,52.0,598.5436
+8B07,J08-51,Ligand MolSA,Replica 2,60.0,598.9076
+8B07,J08-51,Ligand MolSA,Replica 2,68.0,599.0897
+8B07,J08-51,Ligand MolSA,Replica 2,76.0,598.6701
+8B07,J08-51,Ligand MolSA,Replica 2,84.0,598.4437
+8B07,J08-51,Ligand MolSA,Replica 2,92.0,598.0941
+8B07,J08-51,Ligand MolSA,Replica 2,100.0,597.7168
+8B07,J08-51,Ligand PSA,Replica 1,28.0,732.2518
+8B07,J08-51,Ligand PSA,Replica 1,36.0,729.5748
+8B07,J08-51,Ligand PSA,Replica 1,44.0,727.9212
+8B07,J08-51,Ligand PSA,Replica 1,52.0,726.0301
+8B07,J08-51,Ligand PSA,Replica 1,60.0,723.3916
+8B07,J08-51,Ligand PSA,Replica 1,68.0,722.6978
+8B07,J08-51,Ligand PSA,Replica 1,76.0,721.3964
+8B07,J08-51,Ligand PSA,Replica 1,84.0,720.3354
+8B07,J08-51,Ligand PSA,Replica 1,92.0,719.7751
+8B07,J08-51,Ligand PSA,Replica 1,100.0,719.5636
+8B07,J08-51,Ligand PSA,Replica 2,28.0,722.7738
+8B07,J08-51,Ligand PSA,Replica 2,36.0,721.3164
+8B07,J08-51,Ligand PSA,Replica 2,44.0,719.4446
+8B07,J08-51,Ligand PSA,Replica 2,52.0,719.4939
+8B07,J08-51,Ligand PSA,Replica 2,60.0,720.8537
+8B07,J08-51,Ligand PSA,Replica 2,68.0,722.2568
+8B07,J08-51,Ligand PSA,Replica 2,76.0,722.4387
+8B07,J08-51,Ligand PSA,Replica 2,84.0,721.5989
+8B07,J08-51,Ligand PSA,Replica 2,92.0,721.0497
+8B07,J08-51,Ligand PSA,Replica 2,100.0,721.1799
+8B07,J08-51,Protein Cα RMSD,Replica 1,28.0,1.3818
+8B07,J08-51,Protein Cα RMSD,Replica 1,36.0,1.5628
+8B07,J08-51,Protein Cα RMSD,Replica 1,44.0,1.6993
+8B07,J08-51,Protein Cα RMSD,Replica 1,52.0,1.771
+8B07,J08-51,Protein Cα RMSD,Replica 1,60.0,1.8426
+8B07,J08-51,Protein Cα RMSD,Replica 1,68.0,1.8833
+8B07,J08-51,Protein Cα RMSD,Replica 1,76.0,1.9068
+8B07,J08-51,Protein Cα RMSD,Replica 1,84.0,1.9155
+8B07,J08-51,Protein Cα RMSD,Replica 1,92.0,1.9133
+8B07,J08-51,Protein Cα RMSD,Replica 1,100.0,1.8992
+8B07,J08-51,Protein Cα RMSD,Replica 2,28.0,1.441
+8B07,J08-51,Protein Cα RMSD,Replica 2,36.0,1.4717
+8B07,J08-51,Protein Cα RMSD,Replica 2,44.0,1.488
+8B07,J08-51,Protein Cα RMSD,Replica 2,52.0,1.5346
+8B07,J08-51,Protein Cα RMSD,Replica 2,60.0,1.5855
+8B07,J08-51,Protein Cα RMSD,Replica 2,68.0,1.5972
+8B07,J08-51,Protein Cα RMSD,Replica 2,76.0,1.6202
+8B07,J08-51,Protein Cα RMSD,Replica 2,84.0,1.6455
+8B07,J08-51,Protein Cα RMSD,Replica 2,92.0,1.6598
+8B07,J08-51,Protein Cα RMSD,Replica 2,100.0,1.6876
+8B07,J08-51,Ligand SASA,Replica 1,28.0,598.9414
+8B07,J08-51,Ligand SASA,Replica 1,36.0,576.8882
+8B07,J08-51,Ligand SASA,Replica 1,44.0,542.1186
+8B07,J08-51,Ligand SASA,Replica 1,52.0,529.711
+8B07,J08-51,Ligand SASA,Replica 1,60.0,525.7771
+8B07,J08-51,Ligand SASA,Replica 1,68.0,526.2618
+8B07,J08-51,Ligand SASA,Replica 1,76.0,519.1913
+8B07,J08-51,Ligand SASA,Replica 1,84.0,516.1281
+8B07,J08-51,Ligand SASA,Replica 1,92.0,511.5191
+8B07,J08-51,Ligand SASA,Replica 1,100.0,508.7547
+8B07,J08-51,Ligand SASA,Replica 2,28.0,409.1424
+8B07,J08-51,Ligand SASA,Replica 2,36.0,407.4583
+8B07,J08-51,Ligand SASA,Replica 2,44.0,400.2472
+8B07,J08-51,Ligand SASA,Replica 2,52.0,400.5625
+8B07,J08-51,Ligand SASA,Replica 2,60.0,397.3505
+8B07,J08-51,Ligand SASA,Replica 2,68.0,398.3156
+8B07,J08-51,Ligand SASA,Replica 2,76.0,398.3415
+8B07,J08-51,Ligand SASA,Replica 2,84.0,410.4502
+8B07,J08-51,Ligand SASA,Replica 2,92.0,416.422
+8B07,J08-51,Ligand SASA,Replica 2,100.0,421.0964
+8B07,J08-51,Intramolecular H-bonds,Replica 1,28.0,0.037
+8B07,J08-51,Intramolecular H-bonds,Replica 1,36.0,0.0559
+8B07,J08-51,Intramolecular H-bonds,Replica 1,44.0,0.0539
+8B07,J08-51,Intramolecular H-bonds,Replica 1,52.0,0.0561
+8B07,J08-51,Intramolecular H-bonds,Replica 1,60.0,0.0748
+8B07,J08-51,Intramolecular H-bonds,Replica 1,68.0,0.0832
+8B07,J08-51,Intramolecular H-bonds,Replica 1,76.0,0.1105
+8B07,J08-51,Intramolecular H-bonds,Replica 1,84.0,0.1295
+8B07,J08-51,Intramolecular H-bonds,Replica 1,92.0,0.1234
+8B07,J08-51,Intramolecular H-bonds,Replica 1,100.0,0.1261
+8B07,J08-51,Intramolecular H-bonds,Replica 2,28.0,0.1111
+8B07,J08-51,Intramolecular H-bonds,Replica 2,36.0,0.1491
+8B07,J08-51,Intramolecular H-bonds,Replica 2,44.0,0.1909
+8B07,J08-51,Intramolecular H-bonds,Replica 2,52.0,0.215
+8B07,J08-51,Intramolecular H-bonds,Replica 2,60.0,0.1845
+8B07,J08-51,Intramolecular H-bonds,Replica 2,68.0,0.1559
+8B07,J08-51,Intramolecular H-bonds,Replica 2,76.0,0.1533
+8B07,J08-51,Intramolecular H-bonds,Replica 2,84.0,0.156
+8B07,J08-51,Intramolecular H-bonds,Replica 2,92.0,0.1817
+8B07,J08-51,Intramolecular H-bonds,Replica 2,100.0,0.2022
+8B07,J08-51,Ligand rGyr,Replica 1,28.0,6.0193
+8B07,J08-51,Ligand rGyr,Replica 1,36.0,6.0316
+8B07,J08-51,Ligand rGyr,Replica 1,44.0,6.0266
+8B07,J08-51,Ligand rGyr,Replica 1,52.0,6.0259
+8B07,J08-51,Ligand rGyr,Replica 1,60.0,6.0268
+8B07,J08-51,Ligand rGyr,Replica 1,68.0,6.0279
+8B07,J08-51,Ligand rGyr,Replica 1,76.0,6.0299
+8B07,J08-51,Ligand rGyr,Replica 1,84.0,6.0328
+8B07,J08-51,Ligand rGyr,Replica 1,92.0,6.0369
+8B07,J08-51,Ligand rGyr,Replica 1,100.0,6.0384
+8B07,J08-51,Ligand rGyr,Replica 2,28.0,6.0333
+8B07,J08-51,Ligand rGyr,Replica 2,36.0,6.0298
+8B07,J08-51,Ligand rGyr,Replica 2,44.0,6.0206
+8B07,J08-51,Ligand rGyr,Replica 2,52.0,6.0215
+8B07,J08-51,Ligand rGyr,Replica 2,60.0,6.0253
+8B07,J08-51,Ligand rGyr,Replica 2,68.0,6.0305
+8B07,J08-51,Ligand rGyr,Replica 2,76.0,6.0322
+8B07,J08-51,Ligand rGyr,Replica 2,84.0,6.0355
+8B07,J08-51,Ligand rGyr,Replica 2,92.0,6.0381
+8B07,J08-51,Ligand rGyr,Replica 2,100.0,6.0397
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 1,28.0,1.7461
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 1,36.0,2.0191
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 1,44.0,2.1563
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 1,52.0,2.3447
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 1,60.0,2.3657
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 1,68.0,2.3543
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 1,76.0,2.403
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 1,84.0,2.4129
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 1,92.0,2.4207
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 1,100.0,2.3707
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 2,28.0,1.6533
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 2,36.0,1.7677
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 2,44.0,1.9255
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 2,52.0,2.0399
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 2,60.0,2.0722
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 2,68.0,2.0724
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 2,76.0,2.1444
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 2,84.0,2.1898
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 2,92.0,2.2016
+9LIL,J08-67,Ligand Self-aligned RMSD,Replica 2,100.0,2.2632
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 1,28.0,4.2955
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 1,36.0,4.4945
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 1,44.0,4.3347
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 1,52.0,4.3269
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 1,60.0,4.2669
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 1,68.0,4.2748
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 1,76.0,4.2411
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 1,84.0,4.2159
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 1,92.0,4.456
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 1,100.0,4.8096
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 2,28.0,2.9961
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 2,36.0,3.6396
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 2,44.0,6.9229
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 2,52.0,8.4524
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 2,60.0,9.4739
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 2,68.0,10.0957
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 2,76.0,10.4975
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 2,84.0,10.9817
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 2,92.0,11.5121
+9LIL,J08-67,Ligand Protein-aligned RMSD,Replica 2,100.0,11.6907
+9LIL,J08-67,Ligand MolSA,Replica 1,28.0,334.1952
+9LIL,J08-67,Ligand MolSA,Replica 1,36.0,334.2193
+9LIL,J08-67,Ligand MolSA,Replica 1,44.0,334.2625
+9LIL,J08-67,Ligand MolSA,Replica 1,52.0,333.9872
+9LIL,J08-67,Ligand MolSA,Replica 1,60.0,334.0797
+9LIL,J08-67,Ligand MolSA,Replica 1,68.0,334.0549
+9LIL,J08-67,Ligand MolSA,Replica 1,76.0,333.3452
+9LIL,J08-67,Ligand MolSA,Replica 1,84.0,332.6721
+9LIL,J08-67,Ligand MolSA,Replica 1,92.0,332.4441
+9LIL,J08-67,Ligand MolSA,Replica 1,100.0,331.5387
+9LIL,J08-67,Ligand MolSA,Replica 2,28.0,325.528
+9LIL,J08-67,Ligand MolSA,Replica 2,36.0,323.293
+9LIL,J08-67,Ligand MolSA,Replica 2,44.0,324.8129
+9LIL,J08-67,Ligand MolSA,Replica 2,52.0,327.1651
+9LIL,J08-67,Ligand MolSA,Replica 2,60.0,327.0105
+9LIL,J08-67,Ligand MolSA,Replica 2,68.0,326.6996
+9LIL,J08-67,Ligand MolSA,Replica 2,76.0,327.6048
+9LIL,J08-67,Ligand MolSA,Replica 2,84.0,328.4138
+9LIL,J08-67,Ligand MolSA,Replica 2,92.0,328.7915
+9LIL,J08-67,Ligand MolSA,Replica 2,100.0,329.4385
+9LIL,J08-67,Ligand PSA,Replica 1,28.0,235.8614
+9LIL,J08-67,Ligand PSA,Replica 1,36.0,237.1463
+9LIL,J08-67,Ligand PSA,Replica 1,44.0,237.7181
+9LIL,J08-67,Ligand PSA,Replica 1,52.0,237.871
+9LIL,J08-67,Ligand PSA,Replica 1,60.0,238.0522
+9LIL,J08-67,Ligand PSA,Replica 1,68.0,238.1452
+9LIL,J08-67,Ligand PSA,Replica 1,76.0,238.8779
+9LIL,J08-67,Ligand PSA,Replica 1,84.0,239.1355
+9LIL,J08-67,Ligand PSA,Replica 1,92.0,239.0391
+9LIL,J08-67,Ligand PSA,Replica 1,100.0,238.2998
+9LIL,J08-67,Ligand PSA,Replica 2,28.0,234.9065
+9LIL,J08-67,Ligand PSA,Replica 2,36.0,234.2668
+9LIL,J08-67,Ligand PSA,Replica 2,44.0,233.9121
+9LIL,J08-67,Ligand PSA,Replica 2,52.0,235.9776
+9LIL,J08-67,Ligand PSA,Replica 2,60.0,234.4961
+9LIL,J08-67,Ligand PSA,Replica 2,68.0,232.2598
+9LIL,J08-67,Ligand PSA,Replica 2,76.0,232.9544
+9LIL,J08-67,Ligand PSA,Replica 2,84.0,233.7052
+9LIL,J08-67,Ligand PSA,Replica 2,92.0,234.268
+9LIL,J08-67,Ligand PSA,Replica 2,100.0,234.5927
+9LIL,J08-67,Protein Cα RMSD,Replica 1,28.0,2.6377
+9LIL,J08-67,Protein Cα RMSD,Replica 1,36.0,2.6489
+9LIL,J08-67,Protein Cα RMSD,Replica 1,44.0,2.7117
+9LIL,J08-67,Protein Cα RMSD,Replica 1,52.0,2.7595
+9LIL,J08-67,Protein Cα RMSD,Replica 1,60.0,2.756
+9LIL,J08-67,Protein Cα RMSD,Replica 1,68.0,2.8316
+9LIL,J08-67,Protein Cα RMSD,Replica 1,76.0,2.7847
+9LIL,J08-67,Protein Cα RMSD,Replica 1,84.0,2.7653
+9LIL,J08-67,Protein Cα RMSD,Replica 1,92.0,2.7506
+9LIL,J08-67,Protein Cα RMSD,Replica 1,100.0,2.7891
+9LIL,J08-67,Protein Cα RMSD,Replica 2,28.0,3.1576
+9LIL,J08-67,Protein Cα RMSD,Replica 2,36.0,3.2022
+9LIL,J08-67,Protein Cα RMSD,Replica 2,44.0,3.3159
+9LIL,J08-67,Protein Cα RMSD,Replica 2,52.0,3.3137
+9LIL,J08-67,Protein Cα RMSD,Replica 2,60.0,3.3662
+9LIL,J08-67,Protein Cα RMSD,Replica 2,68.0,3.4164
+9LIL,J08-67,Protein Cα RMSD,Replica 2,76.0,3.493
+9LIL,J08-67,Protein Cα RMSD,Replica 2,84.0,3.4497
+9LIL,J08-67,Protein Cα RMSD,Replica 2,92.0,3.4395
+9LIL,J08-67,Protein Cα RMSD,Replica 2,100.0,3.464
+9LIL,J08-67,Ligand SASA,Replica 1,28.0,261.3072
+9LIL,J08-67,Ligand SASA,Replica 1,36.0,258.1297
+9LIL,J08-67,Ligand SASA,Replica 1,44.0,246.1046
+9LIL,J08-67,Ligand SASA,Replica 1,52.0,238.7688
+9LIL,J08-67,Ligand SASA,Replica 1,60.0,235.274
+9LIL,J08-67,Ligand SASA,Replica 1,68.0,235.0736
+9LIL,J08-67,Ligand SASA,Replica 1,76.0,233.7567
+9LIL,J08-67,Ligand SASA,Replica 1,84.0,233.2956
+9LIL,J08-67,Ligand SASA,Replica 1,92.0,236.6408
+9LIL,J08-67,Ligand SASA,Replica 1,100.0,241.338
+9LIL,J08-67,Ligand SASA,Replica 2,28.0,259.3772
+9LIL,J08-67,Ligand SASA,Replica 2,36.0,249.4223
+9LIL,J08-67,Ligand SASA,Replica 2,44.0,273.8021
+9LIL,J08-67,Ligand SASA,Replica 2,52.0,286.3773
+9LIL,J08-67,Ligand SASA,Replica 2,60.0,294.7874
+9LIL,J08-67,Ligand SASA,Replica 2,68.0,289.9263
+9LIL,J08-67,Ligand SASA,Replica 2,76.0,281.9521
+9LIL,J08-67,Ligand SASA,Replica 2,84.0,284.2784
+9LIL,J08-67,Ligand SASA,Replica 2,92.0,281.6124
+9LIL,J08-67,Ligand SASA,Replica 2,100.0,277.0477
+9LIL,J08-67,Intramolecular H-bonds,Replica 1,28.0,0.0
+9LIL,J08-67,Intramolecular H-bonds,Replica 1,36.0,0.0
+9LIL,J08-67,Intramolecular H-bonds,Replica 1,44.0,0.0
+9LIL,J08-67,Intramolecular H-bonds,Replica 1,52.0,0.0
+9LIL,J08-67,Intramolecular H-bonds,Replica 1,60.0,0.0
+9LIL,J08-67,Intramolecular H-bonds,Replica 1,68.0,0.0
+9LIL,J08-67,Intramolecular H-bonds,Replica 1,76.0,0.0
+9LIL,J08-67,Intramolecular H-bonds,Replica 1,84.0,0.0
+9LIL,J08-67,Intramolecular H-bonds,Replica 1,92.0,0.0
+9LIL,J08-67,Intramolecular H-bonds,Replica 1,100.0,0.0025
+9LIL,J08-67,Intramolecular H-bonds,Replica 2,28.0,0.0
+9LIL,J08-67,Intramolecular H-bonds,Replica 2,36.0,0.0
+9LIL,J08-67,Intramolecular H-bonds,Replica 2,44.0,0.0083
+9LIL,J08-67,Intramolecular H-bonds,Replica 2,52.0,0.0062
+9LIL,J08-67,Intramolecular H-bonds,Replica 2,60.0,0.0224
+9LIL,J08-67,Intramolecular H-bonds,Replica 2,68.0,0.0312
+9LIL,J08-67,Intramolecular H-bonds,Replica 2,76.0,0.0339
+9LIL,J08-67,Intramolecular H-bonds,Replica 2,84.0,0.0296
+9LIL,J08-67,Intramolecular H-bonds,Replica 2,92.0,0.0264
+9LIL,J08-67,Intramolecular H-bonds,Replica 2,100.0,0.0237
+9LIL,J08-67,Ligand rGyr,Replica 1,28.0,4.4513
+9LIL,J08-67,Ligand rGyr,Replica 1,36.0,4.6617
+9LIL,J08-67,Ligand rGyr,Replica 1,44.0,4.7582
+9LIL,J08-67,Ligand rGyr,Replica 1,52.0,4.841
+9LIL,J08-67,Ligand rGyr,Replica 1,60.0,4.8795
+9LIL,J08-67,Ligand rGyr,Replica 1,68.0,4.8614
+9LIL,J08-67,Ligand rGyr,Replica 1,76.0,4.8413
+9LIL,J08-67,Ligand rGyr,Replica 1,84.0,4.8179
+9LIL,J08-67,Ligand rGyr,Replica 1,92.0,4.8218
+9LIL,J08-67,Ligand rGyr,Replica 1,100.0,4.7624
+9LIL,J08-67,Ligand rGyr,Replica 2,28.0,4.3622
+9LIL,J08-67,Ligand rGyr,Replica 2,36.0,4.2988
+9LIL,J08-67,Ligand rGyr,Replica 2,44.0,4.4231
+9LIL,J08-67,Ligand rGyr,Replica 2,52.0,4.6111
+9LIL,J08-67,Ligand rGyr,Replica 2,60.0,4.5877
+9LIL,J08-67,Ligand rGyr,Replica 2,68.0,4.5565
+9LIL,J08-67,Ligand rGyr,Replica 2,76.0,4.6329
+9LIL,J08-67,Ligand rGyr,Replica 2,84.0,4.699
+9LIL,J08-67,Ligand rGyr,Replica 2,92.0,4.7324
+9LIL,J08-67,Ligand rGyr,Replica 2,100.0,4.7932
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 1,28.0,3.4272
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 1,36.0,3.4526
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 1,44.0,3.457
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 1,52.0,3.4813
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 1,60.0,3.4973
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 1,68.0,3.3527
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 1,76.0,3.0195
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 1,84.0,2.8306
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 1,92.0,2.7085
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 1,100.0,2.5884
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 2,28.0,1.4513
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 2,36.0,1.6692
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 2,44.0,1.9312
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 2,52.0,2.0816
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 2,60.0,2.1629
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 2,68.0,2.2281
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 2,76.0,2.2756
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 2,84.0,2.293
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 2,92.0,2.3452
+9LIL,TTP-6171,Ligand Self-aligned RMSD,Replica 2,100.0,2.4039
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 1,28.0,7.4625
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 1,36.0,7.2559
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 1,44.0,7.3347
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 1,52.0,7.3794
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 1,60.0,7.4628
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 1,68.0,7.3953
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 1,76.0,7.4477
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 1,84.0,7.4905
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 1,92.0,7.4891
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 1,100.0,7.5018
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 2,28.0,4.6631
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 2,36.0,4.5997
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 2,44.0,4.7266
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 2,52.0,4.9235
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 2,60.0,4.883
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 2,68.0,4.8202
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 2,76.0,4.8373
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 2,84.0,4.8625
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 2,92.0,4.9142
+9LIL,TTP-6171,Ligand Protein-aligned RMSD,Replica 2,100.0,5.0279
+9LIL,TTP-6171,Ligand MolSA,Replica 1,28.0,389.8072
+9LIL,TTP-6171,Ligand MolSA,Replica 1,36.0,389.4762
+9LIL,TTP-6171,Ligand MolSA,Replica 1,44.0,389.2506
+9LIL,TTP-6171,Ligand MolSA,Replica 1,52.0,388.7898
+9LIL,TTP-6171,Ligand MolSA,Replica 1,60.0,388.2279
+9LIL,TTP-6171,Ligand MolSA,Replica 1,68.0,390.0126
+9LIL,TTP-6171,Ligand MolSA,Replica 1,76.0,393.8684
+9LIL,TTP-6171,Ligand MolSA,Replica 1,84.0,396.6723
+9LIL,TTP-6171,Ligand MolSA,Replica 1,92.0,398.8587
+9LIL,TTP-6171,Ligand MolSA,Replica 1,100.0,400.6459
+9LIL,TTP-6171,Ligand MolSA,Replica 2,28.0,417.0595
+9LIL,TTP-6171,Ligand MolSA,Replica 2,36.0,415.7225
+9LIL,TTP-6171,Ligand MolSA,Replica 2,44.0,413.6455
+9LIL,TTP-6171,Ligand MolSA,Replica 2,52.0,412.4751
+9LIL,TTP-6171,Ligand MolSA,Replica 2,60.0,411.9462
+9LIL,TTP-6171,Ligand MolSA,Replica 2,68.0,411.4756
+9LIL,TTP-6171,Ligand MolSA,Replica 2,76.0,411.0564
+9LIL,TTP-6171,Ligand MolSA,Replica 2,84.0,410.921
+9LIL,TTP-6171,Ligand MolSA,Replica 2,92.0,410.5044
+9LIL,TTP-6171,Ligand MolSA,Replica 2,100.0,410.1559
+9LIL,TTP-6171,Ligand PSA,Replica 1,28.0,171.2425
+9LIL,TTP-6171,Ligand PSA,Replica 1,36.0,170.278
+9LIL,TTP-6171,Ligand PSA,Replica 1,44.0,170.0202
+9LIL,TTP-6171,Ligand PSA,Replica 1,52.0,170.0319
+9LIL,TTP-6171,Ligand PSA,Replica 1,60.0,169.9163
+9LIL,TTP-6171,Ligand PSA,Replica 1,68.0,170.3186
+9LIL,TTP-6171,Ligand PSA,Replica 1,76.0,171.5123
+9LIL,TTP-6171,Ligand PSA,Replica 1,84.0,172.3724
+9LIL,TTP-6171,Ligand PSA,Replica 1,92.0,173.0601
+9LIL,TTP-6171,Ligand PSA,Replica 1,100.0,173.5941
+9LIL,TTP-6171,Ligand PSA,Replica 2,28.0,178.3313
+9LIL,TTP-6171,Ligand PSA,Replica 2,36.0,174.4276
+9LIL,TTP-6171,Ligand PSA,Replica 2,44.0,169.4464
+9LIL,TTP-6171,Ligand PSA,Replica 2,52.0,166.7469
+9LIL,TTP-6171,Ligand PSA,Replica 2,60.0,165.2632
+9LIL,TTP-6171,Ligand PSA,Replica 2,68.0,164.0699
+9LIL,TTP-6171,Ligand PSA,Replica 2,76.0,163.142
+9LIL,TTP-6171,Ligand PSA,Replica 2,84.0,162.6191
+9LIL,TTP-6171,Ligand PSA,Replica 2,92.0,162.1199
+9LIL,TTP-6171,Ligand PSA,Replica 2,100.0,161.6686
+9LIL,TTP-6171,Protein Cα RMSD,Replica 1,28.0,2.8524
+9LIL,TTP-6171,Protein Cα RMSD,Replica 1,36.0,2.5054
+9LIL,TTP-6171,Protein Cα RMSD,Replica 1,44.0,2.4927
+9LIL,TTP-6171,Protein Cα RMSD,Replica 1,52.0,2.5286
+9LIL,TTP-6171,Protein Cα RMSD,Replica 1,60.0,2.4775
+9LIL,TTP-6171,Protein Cα RMSD,Replica 1,68.0,2.4396
+9LIL,TTP-6171,Protein Cα RMSD,Replica 1,76.0,2.5743
+9LIL,TTP-6171,Protein Cα RMSD,Replica 1,84.0,2.7032
+9LIL,TTP-6171,Protein Cα RMSD,Replica 1,92.0,2.817
+9LIL,TTP-6171,Protein Cα RMSD,Replica 1,100.0,2.9071
+9LIL,TTP-6171,Protein Cα RMSD,Replica 2,28.0,2.1956
+9LIL,TTP-6171,Protein Cα RMSD,Replica 2,36.0,2.2405
+9LIL,TTP-6171,Protein Cα RMSD,Replica 2,44.0,2.2686
+9LIL,TTP-6171,Protein Cα RMSD,Replica 2,52.0,2.3194
+9LIL,TTP-6171,Protein Cα RMSD,Replica 2,60.0,2.5694
+9LIL,TTP-6171,Protein Cα RMSD,Replica 2,68.0,2.7624
+9LIL,TTP-6171,Protein Cα RMSD,Replica 2,76.0,2.8344
+9LIL,TTP-6171,Protein Cα RMSD,Replica 2,84.0,2.888
+9LIL,TTP-6171,Protein Cα RMSD,Replica 2,92.0,2.9508
+9LIL,TTP-6171,Protein Cα RMSD,Replica 2,100.0,3.0001
+9LIL,TTP-6171,Ligand SASA,Replica 1,28.0,340.0053
+9LIL,TTP-6171,Ligand SASA,Replica 1,36.0,337.3164
+9LIL,TTP-6171,Ligand SASA,Replica 1,44.0,342.8622
+9LIL,TTP-6171,Ligand SASA,Replica 1,52.0,337.9791
+9LIL,TTP-6171,Ligand SASA,Replica 1,60.0,338.7722
+9LIL,TTP-6171,Ligand SASA,Replica 1,68.0,342.6117
+9LIL,TTP-6171,Ligand SASA,Replica 1,76.0,342.8341
+9LIL,TTP-6171,Ligand SASA,Replica 1,84.0,346.075
+9LIL,TTP-6171,Ligand SASA,Replica 1,92.0,349.6665
+9LIL,TTP-6171,Ligand SASA,Replica 1,100.0,350.1477
+9LIL,TTP-6171,Ligand SASA,Replica 2,28.0,324.8978
+9LIL,TTP-6171,Ligand SASA,Replica 2,36.0,329.6821
+9LIL,TTP-6171,Ligand SASA,Replica 2,44.0,344.3909
+9LIL,TTP-6171,Ligand SASA,Replica 2,52.0,352.9672
+9LIL,TTP-6171,Ligand SASA,Replica 2,60.0,355.4181
+9LIL,TTP-6171,Ligand SASA,Replica 2,68.0,357.3004
+9LIL,TTP-6171,Ligand SASA,Replica 2,76.0,360.2344
+9LIL,TTP-6171,Ligand SASA,Replica 2,84.0,362.214
+9LIL,TTP-6171,Ligand SASA,Replica 2,92.0,363.6296
+9LIL,TTP-6171,Ligand SASA,Replica 2,100.0,365.7065
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 1,28.0,0.9383
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 1,36.0,0.9255
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 1,44.0,0.917
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 1,52.0,0.9221
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 1,60.0,0.9127
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 1,68.0,0.9064
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 1,76.0,0.9109
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 1,84.0,0.9111
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 1,92.0,0.9085
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 1,100.0,0.9001
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 2,28.0,0.8395
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 2,36.0,0.8758
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 2,44.0,0.9004
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 2,52.0,0.8941
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 2,60.0,0.9052
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 2,68.0,0.8981
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 2,76.0,0.893
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 2,84.0,0.8986
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 2,92.0,0.9043
+9LIL,TTP-6171,Intramolecular H-bonds,Replica 2,100.0,0.9064
+9LIL,TTP-6171,Ligand rGyr,Replica 1,28.0,4.2105
+9LIL,TTP-6171,Ligand rGyr,Replica 1,36.0,4.182
+9LIL,TTP-6171,Ligand rGyr,Replica 1,44.0,4.1805
+9LIL,TTP-6171,Ligand rGyr,Replica 1,52.0,4.1664
+9LIL,TTP-6171,Ligand rGyr,Replica 1,60.0,4.1581
+9LIL,TTP-6171,Ligand rGyr,Replica 1,68.0,4.2659
+9LIL,TTP-6171,Ligand rGyr,Replica 1,76.0,4.5028
+9LIL,TTP-6171,Ligand rGyr,Replica 1,84.0,4.6778
+9LIL,TTP-6171,Ligand rGyr,Replica 1,92.0,4.8125
+9LIL,TTP-6171,Ligand rGyr,Replica 1,100.0,4.9223
+9LIL,TTP-6171,Ligand rGyr,Replica 2,28.0,6.0893
+9LIL,TTP-6171,Ligand rGyr,Replica 2,36.0,5.9546
+9LIL,TTP-6171,Ligand rGyr,Replica 2,44.0,5.6992
+9LIL,TTP-6171,Ligand rGyr,Replica 2,52.0,5.5426
+9LIL,TTP-6171,Ligand rGyr,Replica 2,60.0,5.4642
+9LIL,TTP-6171,Ligand rGyr,Replica 2,68.0,5.3919
+9LIL,TTP-6171,Ligand rGyr,Replica 2,76.0,5.3428
+9LIL,TTP-6171,Ligand rGyr,Replica 2,84.0,5.3273
+9LIL,TTP-6171,Ligand rGyr,Replica 2,92.0,5.2812
+9LIL,TTP-6171,Ligand rGyr,Replica 2,100.0,5.2279
